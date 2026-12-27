@@ -1,7 +1,7 @@
 {
-  "versi": "1.6",
-  "catatan": "- Berbagi file langsung antar pengguna Oper di Wi-Fi atau hotspot yang sama\n- Pratinjau foto, video, PDF, dan teks sebelum dikirim atau setelah diterima\n- Informasi isi pembaruan di tiap versi",
-  "file": "Oper-1.6.apk",
-  "ukuran": 9806480,
-  "sha256": "2669eb8bfc13787966253a3aeef8a6b1427f087bf4a63e976e64f70c2b0e8495"
+  "versi": "1.7",
+  "catatan": "- Bisa dipasang mulai Android 7.0",
+  "file": "Oper-1.7.apk",
+  "ukuran": 10054756,
+  "sha256": "5bcb6e9657a9d8a7b464061260691f679165abcb01f8717e56d3fb97335a39c2"
 }
