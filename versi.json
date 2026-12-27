@@ -1,7 +1,7 @@
 {
-  "versi": "1.7",
-  "catatan": "- Bisa dipasang mulai Android 7.0",
-  "file": "Oper-1.7.apk",
-  "ukuran": 10054756,
-  "sha256": "5bcb6e9657a9d8a7b464061260691f679165abcb01f8717e56d3fb97335a39c2"
+  "versi": "1.8",
+  "catatan": "- Kirim atau cadangkan aplikasi terpasang, lalu pasang di ponsel lain\n- Tampilan baru dengan efek kaca",
+  "file": "Oper-1.8.apk",
+  "ukuran": 10103992,
+  "sha256": "89c86f81ca1c3ffa5c325e4542f5013ce0faf6ce24628e6c0af9a24b0e326190"
 }
