@@ -1,7 +1,7 @@
 {
-  "versi": "1.8",
-  "catatan": "- Kirim atau cadangkan aplikasi terpasang, lalu pasang di ponsel lain\n- Tampilan baru dengan efek kaca",
-  "file": "Oper-1.8.apk",
-  "ukuran": 10103992,
-  "sha256": "89c86f81ca1c3ffa5c325e4542f5013ce0faf6ce24628e6c0af9a24b0e326190"
+  "versi": "1.9",
+  "catatan": "- Pindah HP: foto, musik, dokumen, kontak, dan aplikasi sekaligus ke ponsel baru\n- Sambung lewat kode QR, bisa juga tanpa Wi-Fi\n- Kiriman antar ponsel dilanjutkan otomatis setelah putus\n- Kirim folder utuh, teks, dan link, juga ke beberapa ponsel sekaligus\n- Cadangan WhatsApp Media, Dokumen, dan folder lain ke PC\n- Mode gelap",
+  "file": "Oper-1.9.apk",
+  "ukuran": 10415736,
+  "sha256": "ec43671e8ac22c38062196d0f6e72974c6062487023329ee717c8bfc0c2c5666"
 }
