@@ -1,7 +1,29 @@
 {
-  "versi": "1.9",
-  "catatan": "- Pindah HP: foto, musik, dokumen, kontak, dan aplikasi sekaligus ke ponsel baru\n- Sambung lewat kode QR, bisa juga tanpa Wi-Fi\n- Kiriman antar ponsel dilanjutkan otomatis setelah putus\n- Kirim folder utuh, teks, dan link, juga ke beberapa ponsel sekaligus\n- Cadangan WhatsApp Media, Dokumen, dan folder lain ke PC\n- Mode gelap",
-  "file": "Oper-1.9.apk",
+  "versi": "2.0",
+  "catatan": "- Oper untuk PC Windows dan Linux: kirim dan terima tanpa mengatur folder\n- PC yang sudah disetujui langsung menerima, juga untuk cadangan otomatis",
+  "file": "Oper-2.0.apk",
   "ukuran": 10415736,
-  "sha256": "ec43671e8ac22c38062196d0f6e72974c6062487023329ee717c8bfc0c2c5666"
+  "sha256": "437bc8e2dece32be30a2c43e9da54a0a31f1ce97b29e3bf55408d9801c04d426",
+  "pc": {
+    "versi": "2.0",
+    "catatan": "- Versi pertama Oper untuk Windows dan Linux",
+    "win": {
+      "file": "Oper-2.0-Windows.exe",
+      "ukuran": 33980074,
+      "sha256": "d71f5262927f1d858b105206e9ee8ea74b5e866719da1ddaa0c0cd468d7ff0fb",
+      "tanda": "crVF6hhBzJUpvjyILeOyd2sU/cQcfzfxtLQYzH1U6UWyUsoZmBa6JkOf/n/VoqjBctPN3CbiT43945qaJbTzMyjF8GBY5KvGR01kGpX+Wjpv9jLA0RNo1u/o+Y/i7t6pGiIGV1pxVaQMYAZqZL3wgMp57sND5OkiUPLD67cLDKkVavAWS/hzPbXM0isNJQE6P6PKeLzBL4StspU3UeaybNGqMUXfdfEETzHqijq81Ob4et+LA/PgDrqK9nOrKUrOkeL64Gp1DgFfCHGeFos/uYnVZueaIjHr7NtDCiBtCZgV6ehg8n0sF0lBFzCf8r4MqS7xI8SZ4rYxQFf99SO4d/INmveYzXNTR3QOv8/xg/V6r3XqbGZP3oFJinNzTDVQk3VWkBngokN9CLLlui1T1i+6C4pJvAOONIGCsIaWBsCYvlVVgzl/e88bcDLFmUFYPncDfhbfrj4BY+dOw7fYAKNOh0ahMOy69/M4YHTUnNXTDDEWNtmypS0cDRMJewZT"
+    },
+    "deb": {
+      "file": "oper-2.0-Ubuntu-Debian.deb",
+      "ukuran": 36665492,
+      "sha256": "9e2aebd897994616510c0e6ba06f821ca2aff5a945531a53c752f8d782216ad4",
+      "tanda": "YBrp/uGjfGamhdj7rENrmNExcKfJmGogugWBZTmw+ALwX3yf8WyYi/S4ppW9wl6y0zTgcq71Wroxdyv6rALqMRt1Q+KbrME6icMul2dqA7lx4LtoSyT8trlXh2zVh4KWzhQz3fprotljpgra4iTka5Z9Bi758/4O6wlGgpDeUgftonUrcn1qOmhsSuyP4HYizbQN53ijUltkv5bXafMSSWYqdNhYPmjZI3TIOehEXF3Xr7otv8zFIzphuLORFL2ZF78HCZdpT4H6BbrO3FdOyCdiAKL63c8OaY31UyKtH659s3kMPaA33hyb1UuHQRKQ3RcW18ybDIC0/Y3wuCzehRoUgrQ0YcoxSWHPrLo/J5QwI7I3l8sXdBrF2UbrnGKai7yWATMhgtb6StFSUeIGz/afDg+727GkLq8rBZ8vX+PMfVjaMVAmlGiC7nXJz0vdMTS2vI9MDz6pfcQ3qDahBSbvQtj4TuToAgp5b2WwB2fHD7qgDOk1Q6H15qpRaecS"
+    },
+    "rpm": {
+      "file": "oper-2.0-Fedora.rpm",
+      "ukuran": 36691025,
+      "sha256": "1e8c5063ed8de190c42182198fad558410e7cb257532be3f0e484f0086be778f",
+      "tanda": "TebouISutCkki2skd0N4w1K7ZFTbQ6CCoQcHoozctehxUj8Ylebh8YelYr28oMPagBFud74KNiVRRYhmytVcmcDRW2Y0wstTG63w0rKnqdoVQ3DvOe0ZhfOy2NqJ2jhJtKHZE9GYBV+gqEjCsxCVdjL/1nhXwbdv5VeBkgKXBtZQBejIPIgxvSHE9+85PYCal/gYW//2sjKGYY8No4et3ygmhZauQiFgGCgLRw8RfkG2yduwrUjgjAADVtfDppCtmEMnRtWDKEPlOdex+O/iJIBmiNhtl1aecZXTC/E4SWYh2KzI1ig/ASZmdpB7t14eUq6gT0al3UeTxSBIEThplCWSl7kwcYnp19VjDQMSIaSU+hbYfMO9PsCy6XesxIrtEp4koEC5G/yXnT+dMNvb3hVfjGqjpsxaowpuvL53kSgkwpq5C5v2HP+OcEFgVfrdjgJmHrM1tWTQQ6/z2xd+CHM24YCsW3j/ZG/C+yohI113JfD4ZFlRlOwvP7Ouj+pg"
+    }
+  }
 }

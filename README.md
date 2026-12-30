@@ -1,6 +1,20 @@
 # Oper
 
-Aplikasi Android untuk memindahkan file antara ponsel dan PC Windows. PC tidak perlu dipasangi apa pun.
+Memindahkan file antara ponsel Android dan PC di jaringan yang sama. Dibuat oleh Symdig (System Digital Teknologi).
 
-Repositori ini hanya berisi APK dan `versi.json`, yang dibaca Oper saat mengecek pembaruan. Unduh berkas `Oper-….apk` di daftar di atas, lalu buka di ponsel Android 7.0 atau lebih baru.
-Setelah terpasang, Oper memberi tahu sendiri bila ada versi baru.
+| Perangkat | Berkas |
+| --- | --- |
+| Android 7.0 atau lebih baru | `Oper-….apk` |
+| Windows 10 dan 11, 64-bit | `Oper-…-Windows.exe` |
+| Ubuntu, Debian, dan turunannya, 64-bit | `oper-…-Ubuntu-Debian.deb` |
+| Fedora, 64-bit | `oper-…-Fedora.rpm` |
+
+Klik nama berkas di daftar di atas, lalu tombol unduh.
+
+- **Windows**: buka berkasnya. Jika muncul "Windows melindungi PC Anda", pilih Info selengkapnya, lalu Tetap jalankan.
+- **Ubuntu/Debian**: `sudo apt install ./oper-….deb`
+- **Fedora**: `sudo dnf install ./oper-….rpm`
+
+Buka Oper di PC dan ponsel. Keduanya langsung saling menemukan, tanpa mengatur folder berbagi. Tanpa memasang apa pun di PC, isi ponsel juga tetap bisa dibuka lewat File Explorer.
+
+Setelah terpasang, Oper memberi tahu sendiri bila ada versi baru. `versi.json` adalah data yang dibacanya.
