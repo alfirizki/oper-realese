@@ -4,6 +4,8 @@ Memindahkan file antara ponsel Android dan PC di jaringan yang sama. Dibuat oleh
 
 Halaman perkenalan: https://alfirizki.github.io/oper-realese/
 
+[Kebijakan privasi](https://alfirizki.github.io/oper-realese/privasi.html) · [Ketentuan penggunaan](https://alfirizki.github.io/oper-realese/ketentuan.html) · [Lisensi](https://alfirizki.github.io/oper-realese/lisensi.html) · [Kontak](https://alfirizki.github.io/oper-realese/kontak.html)
+
 | Perangkat | Berkas |
 | --- | --- |
 | Android 7.0 atau lebih baru | `Oper-….apk` |
