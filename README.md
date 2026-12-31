@@ -2,6 +2,8 @@
 
 Memindahkan file antara ponsel Android dan PC di jaringan yang sama. Dibuat oleh Symdig (System Digital Teknologi).
 
+Halaman perkenalan: https://alfirizki.github.io/oper-realese/
+
 | Perangkat | Berkas |
 | --- | --- |
 | Android 7.0 atau lebih baru | `Oper-….apk` |

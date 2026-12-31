@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Oper</title>
+<meta name="claude:search" content="Landing page aplikasi Oper dari Symdig, untuk memindahkan file antara ponsel Android dan PC Windows atau Linux di jaringan yang sama. Berisi tombol unduh, cara pakai, fitur Pindah HP dan cadangan, keamanan, dan tanya jawab. Tampil biru terang dengan gambar laptop dan ponsel.">
+<meta name="description" content="Pindahkan file antara ponsel Android dan PC Windows atau Linux lewat jaringan yang sama. Tanpa kabel, tanpa mengatur folder.">
+<meta property="og:title" content="Oper"><meta property="og:description" content="Pindahkan file antara ponsel dan PC, langsung lewat Wi-Fi yang sama.">
+<meta property="og:image" content="https://alfirizki.github.io/oper-realese/img/bagikan.png"><meta property="og:url" content="https://alfirizki.github.io/oper-realese/">
+<link rel="icon" href="img/ikon.png">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b1220);--ink:light-dark(#101828,#f2f5fb);--soft:light-dark(#4b5565,#b3bdce);--line:light-dark(#d9dfe8,#2a3548);--blue:#0067e0;--link:light-dark(#0059c4,#7db8ff);--sun:#ffd60a;--sky:light-dark(#dcebff,#12294d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,system-ui,sans-serif;line-height:1.06;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h1{font-size:clamp(36px,5.2vw,58px)}h2{font-size:clamp(30px,3.8vw,44px)}h3{font-size:22px;line-height:1.2}
+p{margin:0;max-width:62ch}a{color:var(--link)}img{display:block;max-width:100%;height:auto}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:8px}
+.band{padding:clamp(48px,6.5vw,92px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
+.soft{color:var(--soft)}
+
+.hero{background:var(--blue);color:#fff;position:relative;overflow:clip}
+nav{display:flex;align-items:center;gap:6px 26px;flex-wrap:wrap;padding:18px max(5vw,16px);max-width:calc(1180px + 10vw);margin:auto}
+nav b{display:flex;align-items:center;gap:10px;font:700 22px "Inter Tight",Inter,sans-serif;margin-right:auto}
+nav svg{width:30px;height:30px}
+nav a{color:#fff;text-decoration:none;padding:10px 0;font-weight:500;font-size:16px}nav a:hover{text-decoration:underline}
+.top{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:20px 48px;align-items:end;padding:clamp(20px,3vw,40px) max(5vw,16px) 0;max-width:calc(1180px + 10vw);margin:auto}
+.top p{font-size:18px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.btn{display:inline-flex;align-items:center;min-height:50px;padding:10px 22px;border-radius:99px;font-weight:600;text-decoration:none;background:var(--sun);color:#14181f}
+.btn:hover{background:#ffe45c}.btn.alt{background:none;color:#fff;box-shadow:inset 0 0 0 2px #fff}.btn.alt:hover{background:#ffffff26}
+.stage{position:relative;max-width:1120px;margin:clamp(34px,4.5vw,60px) auto 0;padding:0 max(5vw,16px);height:clamp(270px,47vw,560px)}
+.lap{position:absolute;left:max(5vw,16px);width:71%;top:0}
+.lap div{background:#15181d;border-radius:18px 18px 0 0;padding:1.5% 1.5% 0}.lap img{border-radius:8px 8px 0 0;width:100%}
+.hp{background:#15181d;border-radius:clamp(20px,3.4vw,40px);padding:clamp(5px,.8vw,10px);box-shadow:0 18px 40px #001f4d59}
+.hp img{border-radius:clamp(15px,2.8vw,31px);width:100%}
+.stage .hp{position:absolute;right:max(5vw,16px);width:24%;top:9%}
+.f{position:absolute;width:clamp(46px,6.6vw,78px);aspect-ratio:.82;background:#fff;border-radius:14%;padding:clamp(5px,.75vw,9px);box-shadow:0 8px 18px #001f4d4d;left:76%;top:0;offset-path:path("M60 95C10 30 -150 25 -240 110");offset-rotate:0deg;animation:go 6s linear infinite}
+.f i{display:block;height:58%;border-radius:12%}.f i+i{height:7%;margin-top:9%;background:#cdd5e1;border-radius:9px}.f i+i+i{width:60%}
+.f:nth-of-type(2){animation-delay:-2s}.f:nth-of-type(3){animation-delay:-4s}
+@keyframes go{0%{offset-distance:0%;opacity:0;rotate:10deg}12%{opacity:1}85%{opacity:1}100%{offset-distance:100%;opacity:0;rotate:-10deg}}
+
+#unduh h2+p{margin-top:12px}
+.dl{list-style:none;margin:30px 0 0;padding:0;border-top:1px solid var(--line)}
+.dl li{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.6fr) auto;gap:8px 28px;align-items:center;padding:20px 0;border-bottom:1px solid var(--line)}
+.dl .btn{background:var(--blue);color:#fff}.dl .btn:hover{background:#0056bd}
+.dl h3+p{font-size:15px;color:var(--soft);margin-top:3px}.dl p{font-size:16px}
+.cmd{display:flex;align-items:center;gap:8px;background:var(--sky);border-radius:12px;padding:4px 4px 4px 14px}
+code{font:14px/1.5 ui-monospace,Consolas,monospace;overflow-wrap:anywhere;flex:1}
+.cmd button{font:600 14px Inter,sans-serif;min-height:44px;padding:0 14px;border:0;border-radius:9px;background:none;color:var(--link);cursor:pointer}.cmd button:hover{background:#0067e022}
+
+.how{background:var(--sun);color:#14181f}
+.steps{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+.steps h3{margin:18px 0 6px}.steps svg{width:100%;height:auto;display:block}
+.how text{font:700 21px "Inter Tight",Inter,sans-serif}
+
+.duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(30px,6vw,84px);align-items:center}
+.duo p{margin-top:16px}.duo ul,.sec ul{margin:20px 0 0;padding:0;list-style:none}
+.duo li,.sec li{padding:12px 0;border-top:1px solid var(--line)}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:clamp(14px,2.4vw,28px);background:var(--sky);border-radius:32px;padding:clamp(22px,4vw,48px) clamp(18px,4vw,48px) 0;height:clamp(340px,48vw,520px);overflow:clip}
+.pair .hp{align-self:start}.pair .hp+.hp{margin-top:44px}
+
+.pc{background:light-dark(#101828,#060b15);color:#fff}
+.pc .duo{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr)}.pc img{border-radius:14px}.pc li{border-color:#ffffff2e}
+.sec{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:20px 70px}.sec ul{margin:0}.sec li:first-child{border:0;padding-top:0}
+.sec li b{display:block;font-weight:600}
+.faq{background:var(--sky)}details{border-top:1px solid light-dark(#b5cdec,#2f4b77)}details:last-child{border-bottom:1px solid light-dark(#b5cdec,#2f4b77)}
+summary{cursor:pointer;padding:18px 0;font-weight:600;font-size:18px}details p{padding:0 0 20px}.faq h2{margin-bottom:26px}
+footer{background:var(--blue);color:#fff}footer a{color:#fff}footer .in{display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between}footer p{margin-top:8px}
+
+@media(max-width:820px){.top,.duo,.pc .duo,.sec{grid-template-columns:minmax(0,1fr)}.top{gap:16px}.sec{gap:24px}}
+@media(max-width:680px){.steps{grid-template-columns:minmax(0,1fr);gap:36px}.steps svg{max-width:340px}
+ .dl li{grid-template-columns:minmax(0,1fr)}.dl .btn{justify-content:center}
+ nav a{font-size:15px}nav b{flex-basis:100%}
+ .stage{height:63vw}.lap{width:92%}.stage .hp{width:33%;top:22%}.f{left:62%;top:4%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.f{animation:none;offset-distance:30%}.f:nth-of-type(2){offset-distance:60%}.f:nth-of-type(3){offset-distance:90%}}
+</style></head><body>
+
+<header class="hero">
+<nav aria-label="Utama"><b><svg viewBox="0 0 72 72" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 26h40M44 14l12 12-12 12M56 46H16M28 34 16 46l12 12"/></svg>Oper</b>
+<a href="#cara">Cara pakai</a><a href="#fitur">Fitur</a><a href="#aman">Keamanan</a><a href="#unduh">Unduh</a></nav>
+<div class="top"><h1>Pindahkan file antara ponsel dan PC, langsung lewat Wi‑Fi yang sama</h1>
+<div><p>Buka Oper di keduanya, pilih file, lalu kirim. Tidak perlu kabel, akun, atau mengatur folder berbagi.</p>
+<div class="btns"><a class="btn" href="#unduh" id="utama">Unduh Oper</a><a class="btn alt" href="#cara">Lihat cara pakai</a></div></div></div>
+<div class="stage"><div class="lap"><div><img src="img/pc.webp" width="1500" height="1080" alt="Oper di PC sedang menerima foto dari ponsel, lengkap dengan persen, kecepatan, dan sisa waktu"></div></div>
+<div class="hp"><img src="img/cadangan.webp" width="620" height="1342" alt="Oper di ponsel sedang menyalin foto ke PC"></div>
+<span class="f" aria-hidden="true"><i style="background:#ff9500"></i><i></i><i></i></span><span class="f" aria-hidden="true"><i style="background:#0067e0"></i><i></i><i></i></span><span class="f" aria-hidden="true"><i style="background:#e0315d"></i><i></i><i></i></span></div>
+</header>
+
+<main>
+<section class="band" id="unduh"><div class="in"><h2>Unduh Oper <span id="versi">2.0</span></h2>
+<p class="soft">Pasang di ponsel dan di PC. Setelah itu Oper memberi tahu sendiri bila ada versi baru.</p>
+<ul class="dl">
+<li><div><h3>Android</h3><p>Android 7.0 atau lebih baru</p></div><p>Buka berkasnya di ponsel, lalu izinkan pemasangan dari sumber ini.</p><a class="btn" data-k="apk" href="https://raw.githubusercontent.com/alfirizki/oper-realese/240c143f5bb7d019bbb5a25d2255c2ca85a933f7/Oper-2.0.apk">Unduh APK, 10 MB</a></li>
+<li><div><h3>Windows</h3><p>Windows 10 atau 11, 64-bit</p></div><p>Bila muncul “Windows melindungi PC Anda”, pilih Info selengkapnya, lalu Tetap jalankan.</p><a class="btn" data-k="win" href="https://raw.githubusercontent.com/alfirizki/oper-realese/240c143f5bb7d019bbb5a25d2255c2ca85a933f7/Oper-2.0-Windows.exe">Unduh EXE, 34 MB</a></li>
+<li><div><h3>Ubuntu dan Debian</h3><p>Termasuk turunannya, 64-bit</p></div><div class="cmd"><code id="c-deb">sudo apt install ./oper-2.0-Ubuntu-Debian.deb</code><button data-c="c-deb">Salin</button></div><a class="btn" data-k="deb" href="https://raw.githubusercontent.com/alfirizki/oper-realese/240c143f5bb7d019bbb5a25d2255c2ca85a933f7/oper-2.0-Ubuntu-Debian.deb">Unduh DEB, 37 MB</a></li>
+<li><div><h3>Fedora</h3><p>64-bit</p></div><div class="cmd"><code id="c-rpm">sudo dnf install ./oper-2.0-Fedora.rpm</code><button data-c="c-rpm">Salin</button></div><a class="btn" data-k="rpm" href="https://raw.githubusercontent.com/alfirizki/oper-realese/240c143f5bb7d019bbb5a25d2255c2ca85a933f7/oper-2.0-Fedora.rpm">Unduh RPM, 37 MB</a></li>
+</ul></div></section>
+
+<section class="band how" id="cara"><div class="in"><h2>Tiga langkah, dan hanya sekali mencocokkan kode</h2>
+<ol class="steps">
+<li><svg viewBox="0 0 340 170" aria-hidden="true"><rect x="22" y="30" width="176" height="112" rx="10" fill="#15181d"/><rect x="30" y="38" width="160" height="96" rx="4" fill="#fff"/><path d="M4 142h212l-12 12H16z" fill="#8a93a3"/><rect x="40" y="48" width="46" height="8" rx="4" fill="#0067e0"/><rect x="40" y="66" width="62" height="56" rx="7" fill="#cfe2ff"/><rect x="110" y="66" width="70" height="24" rx="7" fill="#cfe2ff"/><rect x="110" y="98" width="70" height="24" rx="7" fill="#0067e0"/><rect x="252" y="18" width="74" height="138" rx="14" fill="#15181d"/><rect x="258" y="24" width="62" height="126" rx="9" fill="#fff"/><rect x="266" y="36" width="46" height="40" rx="7" fill="#cfe2ff"/><rect x="266" y="86" width="46" height="9" rx="4" fill="#0067e0"/><g fill="none" stroke="#0067e0" stroke-width="6" stroke-linecap="round"><path d="M224 98a10 10 0 0 0 0-14M234 107a24 24 0 0 0 0-32"/></g></svg><h3>Buka Oper di keduanya</h3><p>Ponsel dan PC saling menemukan selama berada di jaringan yang sama. Hotspot ponsel juga bisa.</p></li>
+<li><svg viewBox="0 0 340 170" aria-hidden="true"><g transform="rotate(-5 80 90)"><rect x="24" y="34" width="112" height="104" rx="14" fill="#fff"/><rect x="38" y="48" width="84" height="58" rx="8" fill="#ff9500"/><path d="M38 98l24-26 18 18 12-11 30 27H46a8 8 0 0 1-8-8z" fill="#c25e00"/><circle cx="104" cy="64" r="8" fill="#fff"/><rect x="38" y="116" width="58" height="8" rx="4" fill="#c9d1dd"/></g><g transform="rotate(6 190 90)"><rect x="138" y="28" width="100" height="116" rx="14" fill="#fff"/><path d="M154 50h50M154 66h66M154 82h66M154 98h44" stroke="#0067e0" stroke-width="7" stroke-linecap="round"/><rect x="154" y="116" width="50" height="10" rx="5" fill="#c9d1dd"/></g><rect x="240" y="60" width="86" height="60" rx="30" fill="#0067e0"/><path d="M265 90h34M287 77l13 13-13 13" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Pilih, lalu kirim</h3><p>Dari ponsel, pilih foto, dokumen, atau aplikasi. Dari PC, seret file atau satu folder penuh ke jendela Oper.</p></li>
+<li><svg viewBox="0 0 340 170" aria-hidden="true"><rect x="10" y="40" width="146" height="90" rx="16" fill="#15181d"/><rect x="18" y="48" width="130" height="74" rx="10" fill="#fff"/><text x="83" y="93" text-anchor="middle" fill="#101828">482 913</text><rect x="184" y="40" width="146" height="90" rx="16" fill="#15181d"/><rect x="192" y="48" width="130" height="74" rx="10" fill="#fff"/><text x="257" y="93" text-anchor="middle" fill="#101828">482 913</text><circle cx="170" cy="85" r="25" fill="#248a3d" stroke="#ffd60a" stroke-width="6"/><path d="M159 86l8 8 14-17" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Cocokkan kodenya</h3><p>Pilih “Selalu terima dari ponsel ini” di PC. Setelah itu kiriman dari ponsel masuk tanpa bertanya lagi.</p></li>
+</ol></div></section>
+
+<section class="band" id="fitur"><div class="in duo"><div class="pair"><div class="hp"><img src="img/pindah.webp" width="620" height="1342" alt="Layar Pindah HP: pilih foto, dokumen, kontak, dan aplikasi yang dipindahkan"></div><div class="hp"><img src="img/dekat.webp" width="620" height="1342" alt="Layar berbagi ke ponsel lain yang memakai Oper"></div></div>
+<div><h2>Ganti ponsel atau berbagi ke teman, tanpa PC</h2><p class="soft">Dua ponsel yang memakai Oper bisa saling mengirim langsung.</p>
+<ul><li><b>Pindah HP</b> membawa foto, musik, dokumen, kontak, dan aplikasi sekaligus. Chat dan login di dalam aplikasi tidak ikut.</li><li><b>Kode QR</b> menyambungkan dua ponsel, bahkan saat tidak ada Wi‑Fi.</li><li><b>Aplikasi terpasang</b> bisa dikirim atau disimpan sebagai APK.</li><li><b>Kiriman yang terputus</b> dilanjutkan dari bagian terakhir.</li></ul></div></div></section>
+
+<section class="band pc"><div class="in duo"><img src="img/pc-gelap.webp" width="1300" height="936" alt="Jendela Oper di PC dalam mode gelap dengan daftar file dan ponsel tujuan">
+<div><h2>PC jadi tempat aman untuk foto ponsel</h2><p>Cadangan berjalan otomatis selama ponsel di Wi‑Fi yang sama dan Oper terbuka di PC.</p>
+<ul><li>Foto disusun per bulan, dan hanya file baru yang disalin.</li><li>Media WhatsApp, dokumen, dan folder lain bisa ikut.</li><li>Menghapus foto di ponsel tidak menghapus salinannya di PC.</li><li>PC tidak bisa dipasangi aplikasi? Isi ponsel tetap bisa dibuka lewat File Explorer.</li></ul></div></div></section>
+
+<section class="band" id="aman"><div class="in sec"><div><h2>File Anda tidak mampir ke server mana pun</h2></div>
+<ul><li><b>Langsung antar perangkat</b><span class="soft">File berpindah di jaringan lokal Anda, tidak lewat internet.</span></li><li><b>Terenkripsi antar Oper</b><span class="soft">Setiap kiriman dari Oper ke Oper memakai kunci baru, dan kode enam angka memastikan lawannya benar.</span></li><li><b>Tanpa akun</b><span class="soft">Oper hanya menghubungi internet untuk memeriksa versi baru, tanpa mengirim data Anda.</span></li><li><b>Hati-hati dengan File Explorer</b><span class="soft">Akses lewat File Explorer memakai FTP yang tidak terenkripsi. Pakai hanya di jaringan yang Anda percaya.</span></li></ul></div></section>
+
+<section class="band faq"><div class="in"><h2>Yang sering ditanyakan</h2>
+<details open><summary>PC atau ponsel saya tidak muncul. Apa yang harus diperiksa?</summary><p>Pastikan Oper terbuka di keduanya dan keduanya di Wi‑Fi yang sama. Jaringan tamu di kantor atau kafe sering melarang perangkat saling terhubung. Coba pakai hotspot ponsel.</p></details>
+<details><summary>Apakah kuota internet terpakai?</summary><p>Tidak untuk memindahkan file. Internet hanya dipakai saat mengunduh Oper dan memeriksa pembaruan.</p></details>
+<details><summary>Seberapa besar file yang bisa dikirim?</summary><p>Oper tidak membatasi ukuran file. Batasnya adalah ruang kosong di perangkat penerima, dan paling banyak 200.000 file sekali kirim.</p></details>
+<details><summary>Apakah ada untuk iPhone atau Mac?</summary><p>Belum. Oper tersedia untuk Android, Windows, Ubuntu, Debian, dan Fedora.</p></details></div></section>
+</main>
+
+<footer class="band"><div class="in"><div><h2>Oper</h2><p>Dibuat oleh Symdig, System Digital Teknologi</p></div><div class="btns" style="margin:0"><a class="btn" href="#unduh">Unduh Oper</a><a class="btn alt" href="https://github.com/alfirizki/oper-realese">Semua berkas di GitHub</a></div></div></footer>
+
+<script>{
+const $=s=>document.querySelector(s);
+for(const b of document.querySelectorAll('[data-c]'))b.onclick=async()=>{const c=$('#'+b.dataset.c);let t='Tersalin';try{await navigator.clipboard.writeText(c.textContent)}catch{getSelection().selectAllChildren(c);t='Tekan Ctrl+C'}b.textContent=t;setTimeout(()=>b.textContent='Salin',2000)};
+// Tombol utama langsung menunjuk berkas yang cocok untuk perangkat ini.
+const ua=navigator.userAgent,k=/Android/.test(ua)?'apk':/Windows/.test(ua)?'win':null;
+const main=()=>{if(k){$('#utama').href=$(`[data-k=${k}]`).href;$('#utama').textContent=k=='apk'?'Unduh untuk Android':'Unduh untuk Windows'}};main();
+// Bila halaman ini ditaruh di situs sendiri, tautannya mengikuti versi terbaru.
+const raw='https://raw.githubusercontent.com/alfirizki/oper-realese/main/';
+fetch(raw+'versi.json').then(r=>r.ok?r.json():0).then(v=>{if(!v)return;
+ const ok=/^[\w.-]+$/,label={apk:'APK',win:'EXE',deb:'DEB',rpm:'RPM'},all={apk:v,...v.pc};
+ for(const a of document.querySelectorAll('[data-k]')){const f=all[a.dataset.k];if(!f||!ok.test(f.file))continue;a.href=raw+f.file;a.textContent=`Unduh ${label[a.dataset.k]}, ${Math.round(f.ukuran/1e6)} MB`;
+  const c=$('#c-'+a.dataset.k);if(c)c.textContent=c.textContent.replace(/\.\/.*/,'./'+f.file)}
+ $('#versi').textContent=v.versi;main()}).catch(()=>{});
+}</script></body></html>
