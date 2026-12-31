@@ -2,141 +2,319 @@
 <html lang="id"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Oper</title>
-<meta name="claude:search" content="Landing page aplikasi Oper dari Symdig, untuk memindahkan file antara ponsel Android dan PC Windows atau Linux di jaringan yang sama. Berisi tombol unduh, cara pakai, fitur Pindah HP dan cadangan, keamanan, dan tanya jawab. Tampil biru terang dengan gambar laptop dan ponsel.">
-<meta name="description" content="Pindahkan file antara ponsel Android dan PC Windows atau Linux lewat jaringan yang sama. Tanpa kabel, tanpa mengatur folder.">
+<meta name="claude:search" content="Situs aplikasi Oper dari Symdig untuk memindahkan file antara ponsel Android dan PC Windows atau Linux di jaringan yang sama. Pengunjung bisa mencoba simulasi kirim file, memilih panduan sesuai kebutuhan, menghitung perkiraan waktu, membandingkan cara sambung, dan mengunduh pemasang beserta SHA-256. Tampil biru dengan laptop dan ponsel yang bergerak.">
+<meta name="description" content="Pindahkan file antara ponsel Android dan PC Windows atau Linux lewat jaringan yang sama. Tanpa kabel, tanpa akun, tanpa mengatur folder.">
 <meta property="og:title" content="Oper"><meta property="og:description" content="Pindahkan file antara ponsel dan PC, langsung lewat Wi-Fi yang sama.">
 <meta property="og:image" content="https://alfirizki.github.io/oper-realese/img/bagikan.png"><meta property="og:url" content="https://alfirizki.github.io/oper-realese/">
 <link rel="icon" href="img/ikon.png">
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#0b1220);--ink:light-dark(#101828,#f2f5fb);--soft:light-dark(#4b5565,#b3bdce);--line:light-dark(#d9dfe8,#2a3548);--blue:#0067e0;--link:light-dark(#0059c4,#7db8ff);--sun:#ffd60a;--sky:light-dark(#dcebff,#12294d)}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b1220);--ink:light-dark(#101828,#f2f5fb);--soft:light-dark(#4b5565,#b3bdce);--line:light-dark(#d9dfe8,#2a3548);--card:light-dark(#fff,#162036);--blue:#0067e0;--link:light-dark(#0059c4,#7db8ff);--sun:#ffd60a;--sky:light-dark(#dcebff,#12294d);--skyline:light-dark(#b5cdec,#2f4b77);--green:#248a3d;--ease:cubic-bezier(.2,.8,.2,1)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:20px}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Inter Tight",Inter,system-ui,sans-serif;line-height:1.06;letter-spacing:-.02em;margin:0;text-wrap:balance}
-h1{font-size:clamp(36px,5.2vw,58px)}h2{font-size:clamp(30px,3.8vw,44px)}h3{font-size:22px;line-height:1.2}
-p{margin:0;max-width:62ch}a{color:var(--link)}img{display:block;max-width:100%;height:auto}
-:focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:8px}
-.band{padding:clamp(48px,6.5vw,92px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
-.soft{color:var(--soft)}
+h1,h2,h3{font-family:"Inter Tight",Inter,system-ui,sans-serif;line-height:1.08;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h1{font-size:clamp(36px,4.3vw,52px)}h2{font-size:clamp(30px,3.6vw,42px)}h3{font-size:21px;line-height:1.25;letter-spacing:-.01em}
+p{margin:0;max-width:62ch}a{color:var(--link)}img{display:block;max-width:100%;height:auto}[hidden]{display:none!important}
+button,input{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid #ff9500;outline-offset:3px;border-radius:8px}
+.band{padding:clamp(52px,7vw,100px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
+.soft{color:var(--soft)}.head{max-width:760px;margin-bottom:clamp(26px,3.4vw,44px)}.head p{margin-top:12px;font-size:18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 24px;border-radius:99px;font-weight:600;text-decoration:none;background:var(--blue);color:#fff;transition:background .2s,transform .2s var(--ease)}
+.btn:hover{background:#0056bd;transform:translateY(-2px)}.btn:active{transform:none}
+.btn.sun{background:var(--sun);color:#14181f}.btn.sun:hover{background:#ffe45c}
+.btn.alt{background:none;color:#fff;box-shadow:inset 0 0 0 2px #fff}.btn.alt:hover{background:#ffffff26}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
 
-.hero{background:var(--blue);color:#fff;position:relative;overflow:clip}
-nav{display:flex;align-items:center;gap:6px 26px;flex-wrap:wrap;padding:18px max(5vw,16px);max-width:calc(1180px + 10vw);margin:auto}
-nav b{display:flex;align-items:center;gap:10px;font:700 22px "Inter Tight",Inter,sans-serif;margin-right:auto}
-nav svg{width:30px;height:30px}
-nav a{color:#fff;text-decoration:none;padding:10px 0;font-weight:500;font-size:16px}nav a:hover{text-decoration:underline}
-.top{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:20px 48px;align-items:end;padding:clamp(20px,3vw,40px) max(5vw,16px) 0;max-width:calc(1180px + 10vw);margin:auto}
-.top p{font-size:18px}
-.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
-.btn{display:inline-flex;align-items:center;min-height:50px;padding:10px 22px;border-radius:99px;font-weight:600;text-decoration:none;background:var(--sun);color:#14181f}
-.btn:hover{background:#ffe45c}.btn.alt{background:none;color:#fff;box-shadow:inset 0 0 0 2px #fff}.btn.alt:hover{background:#ffffff26}
-.stage{position:relative;max-width:1120px;margin:clamp(34px,4.5vw,60px) auto 0;padding:0 max(5vw,16px);height:clamp(270px,47vw,560px)}
-.lap{position:absolute;left:max(5vw,16px);width:71%;top:0}
-.lap div{background:#15181d;border-radius:18px 18px 0 0;padding:1.5% 1.5% 0}.lap img{border-radius:8px 8px 0 0;width:100%}
-.hp{background:#15181d;border-radius:clamp(20px,3.4vw,40px);padding:clamp(5px,.8vw,10px);box-shadow:0 18px 40px #001f4d59}
-.hp img{border-radius:clamp(15px,2.8vw,31px);width:100%}
-.stage .hp{position:absolute;right:max(5vw,16px);width:24%;top:9%}
-.f{position:absolute;width:clamp(46px,6.6vw,78px);aspect-ratio:.82;background:#fff;border-radius:14%;padding:clamp(5px,.75vw,9px);box-shadow:0 8px 18px #001f4d4d;left:76%;top:0;offset-path:path("M60 95C10 30 -150 25 -240 110");offset-rotate:0deg;animation:go 6s linear infinite}
-.f i{display:block;height:58%;border-radius:12%}.f i+i{height:7%;margin-top:9%;background:#cdd5e1;border-radius:9px}.f i+i+i{width:60%}
-.f:nth-of-type(2){animation-delay:-2s}.f:nth-of-type(3){animation-delay:-4s}
-@keyframes go{0%{offset-distance:0%;opacity:0;rotate:10deg}12%{opacity:1}85%{opacity:1}100%{offset-distance:100%;opacity:0;rotate:-10deg}}
+.bar{position:sticky;top:0;z-index:20;background:var(--blue);color:#fff}
+.bar nav{display:flex;align-items:center;gap:26px;max-width:calc(1180px + 10vw);margin:auto;padding:12px max(5vw,16px);height:68px}
+.bar b{display:flex;align-items:center;gap:10px;font:700 22px "Inter Tight",Inter,sans-serif;margin-right:auto}
+.bar svg{width:28px;height:28px}
+.bar nav a{color:#fff;text-decoration:none;font-weight:500;font-size:16px;padding:10px 0;background:linear-gradient(#fff,#fff) 0 calc(100% - 6px)/0 2px no-repeat;transition:background-size .3s var(--ease)}
+.bar nav a:hover,.bar nav a.on{background-size:100% 2px}
+.bar nav .btn{min-height:44px;padding:8px 20px;background:var(--sun);color:#14181f;font-weight:600}
+#menu{display:flex;gap:26px}#buka{display:none;width:44px;height:44px;border:0;background:none;padding:12px 10px;margin:0 -10px 0 -8px}#buka i,#buka i::before,#buka i::after{content:"";display:block;height:2.5px;background:#fff;border-radius:9px;transition:transform .3s var(--ease),background .2s}#buka i::before{transform:translateY(-7px)}#buka i::after{transform:translateY(4.5px)}[aria-expanded=true]#buka i{background:none}[aria-expanded=true]#buka i::before{transform:rotate(45deg)}[aria-expanded=true]#buka i::after{transform:translateY(-2.5px) rotate(-45deg)}
+#read{position:absolute;left:0;bottom:0;height:3px;width:100%;background:var(--sun);transform:scaleX(0);transform-origin:0 0}
 
-#unduh h2+p{margin-top:12px}
-.dl{list-style:none;margin:30px 0 0;padding:0;border-top:1px solid var(--line)}
-.dl li{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.6fr) auto;gap:8px 28px;align-items:center;padding:20px 0;border-bottom:1px solid var(--line)}
-.dl .btn{background:var(--blue);color:#fff}.dl .btn:hover{background:#0056bd}
-.dl h3+p{font-size:15px;color:var(--soft);margin-top:3px}.dl p{font-size:16px}
-.cmd{display:flex;align-items:center;gap:8px;background:var(--sky);border-radius:12px;padding:4px 4px 4px 14px}
+.hero{background:var(--blue);color:#fff;overflow:clip}
+.hero .in{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:clamp(28px,4vw,60px);align-items:center}
+.hero.band{padding-top:clamp(24px,3.4vw,48px);padding-bottom:clamp(40px,4.6vw,68px)}
+.hero h1+p{margin-top:18px;font-size:18px}
+.hero dl{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;margin:30px 0 0;padding-top:20px;border-top:1px solid #ffffff4d;font-size:16px}
+dt{font-weight:600}dd{margin:0}
+
+/* simulasi */
+#demo{color:#101828}
+.seg{display:flex;background:#0050b3;border-radius:99px;padding:4px;color:#fff;max-width:360px;margin:0 auto 18px}
+.seg button{flex:1;border:0;background:none;min-height:44px;border-radius:99px;font-weight:600;font-size:15px;transition:background .25s,color .25s}
+.seg [aria-pressed=true]{background:#fff;color:#0059c4}
+.stage{position:relative;height:430px}
+.lap{z-index:0;position:absolute;inset:0 15% 24px 0}
+.scr{height:100%;background:#15181d;border-radius:18px 18px 4px 4px;padding:9px}
+.lap::after{content:"";display:block;height:16px;margin:0 -3%;background:linear-gradient(#c6ccd6,#8d96a5);border-radius:3px 3px 14px 14px}
+.ui{height:100%;border-radius:10px;overflow:hidden;position:relative;background:linear-gradient(120deg,#d9ebff,#ecebff 55%,#ffe3ea);padding:16px 18px}
+.ui h3{font-size:20px;color:#101828}.ui small{font-size:13px;color:#4b5565;display:flex;align-items:center;gap:6px;margin-top:2px}
+.ui small::before{content:"";width:8px;height:8px;border-radius:9px;background:#2fb350;flex:none}
+.fone{z-index:1;position:absolute;right:0;bottom:0;width:min(37%,215px);height:372px;background:#15181d;border-radius:32px;padding:8px;box-shadow:0 18px 40px #001f4d66}
+.fone .ui{border-radius:25px;padding:20px 12px 12px;background:linear-gradient(160deg,#d5e8ff,#efe9ff 60%,#ffe2ec)}
+.list{display:grid;gap:7px;margin-top:12px}.lap .list{width:64%}
+.fi{display:grid;grid-template-columns:34px minmax(0,1fr) 20px;gap:9px;align-items:center;text-align:left;width:100%;min-height:48px;border:0;background:#fff;border-radius:13px;padding:6px 9px;font-size:14px;line-height:1.25;color:#101828;transition:transform .2s var(--ease),box-shadow .2s}
+button.fi:hover{transform:translateY(-2px)}.fi b{font-weight:600;display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.fi span:not(.ico){font-size:13px;color:#4b5565}
+.fi::after{content:"";width:20px;height:20px;border-radius:99px;border:2px solid #aab3c1}
+.fi[aria-pressed=true]::after{border-color:#0067e0;background:#0067e0 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 10.5l3.5 3.5L15 7'/%3E%3C/svg%3E") center/cover}
+.fi.done::after{border-color:#248a3d;background:#248a3d url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 10.5l3.5 3.5L15 7'/%3E%3C/svg%3E") center/cover}
+.ico{width:34px;height:34px;border-radius:9px;display:grid;place-items:center;color:#fff;flex:none}.ico svg{width:20px;height:20px}
+.go{width:100%;border:0;min-height:44px;border-radius:99px;background:#0067e0;color:#fff;font-weight:600;font-size:15px;margin-top:10px;transition:background .2s}.go:disabled{background:#c5ccd7;color:#3d4655;cursor:default}
+.lap .go{width:64%}
+.empty{border:2px dashed #9db4d3;border-radius:14px;padding:22px 12px;text-align:center;font-size:14px;color:#3d4655;margin-top:12px;line-height:1.4}.lap .empty{width:64%}
+.pg{margin-top:12px;background:#fff;border-radius:14px;padding:12px}.lap .pg{width:64%}
+.pg b{font:700 26px "Inter Tight",Inter,sans-serif;font-variant-numeric:tabular-nums}.pg i{display:block;height:7px;border-radius:9px;background:#e3e7ee;overflow:hidden;margin-top:6px}
+.pg i::before{content:"";display:block;height:100%;background:#ff9500;border-radius:9px;transform:scaleX(var(--p,0));transform-origin:0 0}
+.ask{position:absolute;inset:0;background:#10182866;display:grid;place-items:center;padding:10px;z-index:3;border-radius:inherit}
+.ask div{background:#fff;border-radius:22px;padding:16px;text-align:center;width:100%;max-width:290px;animation:pop .35s var(--ease)}
+.lap .ask{padding-right:24%}.ask p{font-size:14px;line-height:1.35}.ask strong{display:block;font:700 30px "Inter Tight",Inter,sans-serif;letter-spacing:.03em;margin:4px 0}
+.ask button{width:100%;border:0;min-height:44px;border-radius:99px;font-weight:600;font-size:14px;margin-top:6px;background:#e9ecf1;color:#0059c4;padding:4px 8px;line-height:1.2}.ask button:first-of-type{background:#0067e0;color:#fff;margin-top:12px}.ask button:last-child{color:#b3261e}
+.fly{position:absolute;z-index:5;left:0;top:0;pointer-events:none;box-shadow:0 8px 18px #001f4d59}
+@keyframes pop{from{transform:scale(.88);opacity:0}}
+#say{color:#fff;text-align:center;margin:18px auto 0;min-height:3.1em;font-size:16px;max-width:52ch}
+#say button{border:0;background:none;color:#fff;text-decoration:underline;font-weight:600;padding:10px 4px;margin:-10px 0}
+
+/* kebutuhan */
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:4px 4px 14px;margin:0 -4px;scrollbar-width:thin}
+.tabs button{flex:none;border:1px solid var(--line);background:none;border-radius:99px;min-height:46px;padding:8px 20px;font-weight:600;font-size:16px;transition:background .2s,color .2s}
+.tabs button:hover{border-color:var(--blue)}.tabs [aria-selected=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+.use{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center;margin-top:18px}
+.shot{background:var(--sky);border-radius:28px;height:clamp(320px,42vw,500px);overflow:clip;display:grid;place-items:center;padding:36px 36px 0;align-items:start}
+.shot img{animation:up .6s var(--ease)}.shot .p{width:min(270px,72%);border:9px solid #15181d;border-radius:38px;box-shadow:0 18px 40px #001f4d40}.shot .d{border:9px solid #15181d;border-radius:18px;width:100%;margin-block:auto 36px;align-self:center}
+@keyframes up{from{transform:translateY(46px);opacity:0}}
+.use ol{margin:22px 0 0;padding:0;list-style:none;counter-reset:n}
+.use li{counter-increment:n;display:grid;grid-template-columns:34px 1fr;gap:14px;padding:13px 0;border-top:1px solid var(--line)}
+.use li::before{content:counter(n);width:30px;height:30px;border-radius:99px;background:var(--sky);color:var(--link);font-weight:700;font-size:15px;display:grid;place-items:center}
+.use h3{font-size:28px}.use h3+p{margin-top:10px}.note{font-size:15px;color:var(--soft);margin-top:14px}
+
+/* waktu */
+.sky{background:var(--sky)}
+.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);background:var(--card);border-radius:28px;overflow:clip}
+.calc>div{padding:clamp(22px,3.4vw,44px)}
+fieldset{border:0;margin:0 0 26px;padding:0}legend,.lab{display:flex;justify-content:space-between;gap:12px;width:100%;font-weight:600;padding:0;margin-bottom:10px}.lab output{white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--link)}
+.pick{display:flex;flex-wrap:wrap;gap:8px}.pick button{border:1px solid var(--line);background:none;border-radius:12px;min-height:44px;padding:8px 14px;font-size:15px;font-weight:500;transition:background .2s}.pick button:hover{border-color:var(--blue)}.pick [aria-pressed=true]{background:var(--sky);border-color:var(--blue);color:var(--link);font-weight:600}
+input[type=range]{width:100%;height:44px;margin:0;appearance:none;background:none;cursor:pointer}
+input[type=range]::-webkit-slider-runnable-track{height:8px;border-radius:9px;background:linear-gradient(var(--blue),var(--blue)) 0/var(--v,50%) 100% no-repeat var(--line)}
+input[type=range]::-moz-range-track{height:8px;border-radius:9px;background:var(--line)}input[type=range]::-moz-range-progress{height:8px;border-radius:9px;background:var(--blue)}
+input[type=range]::-webkit-slider-thumb{appearance:none;width:28px;height:28px;margin-top:-10px;border-radius:99px;background:#fff;border:7px solid var(--blue);box-shadow:0 2px 8px #001f4d40}
+input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:99px;background:#fff;border:7px solid var(--blue)}
+.res{background:var(--blue);color:#fff;display:flex;flex-direction:column;justify-content:center}
+.res strong{font:700 clamp(38px,5vw,60px)/1.05 "Inter Tight",Inter,sans-serif;letter-spacing:-.02em;display:block;margin:4px 0 30px}
+.bars p{display:flex;justify-content:space-between;gap:12px;max-width:none;font-size:16px;margin-bottom:6px}.bars i{display:block;height:20px;border-radius:7px;background:#ffffff30;overflow:hidden;margin-bottom:20px}
+.bars i::before{content:"";display:block;height:100%;border-radius:7px;background:var(--c);transform:translateX(calc(var(--w,0%) - 100%));transition:transform .5s var(--ease)}
+.res small{font-size:14px;line-height:1.5}
+
+/* tabel */
+table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:16px 18px;border-bottom:1px solid var(--line);vertical-align:top}thead th{font:700 19px "Inter Tight",Inter,sans-serif;vertical-align:bottom}thead small{display:block;font:400 14px Inter,sans-serif;color:var(--soft);margin-top:2px}tbody th{font-weight:500;color:var(--soft);padding-left:0}
+.best{background:var(--sky)}thead .best{border-radius:18px 18px 0 0}tr:last-child .best{border-radius:0 0 18px 18px}tr:last-child>*{border-bottom:0}
+.y::before,.n::before{content:"";display:inline-block;width:18px;height:18px;border-radius:99px;margin-right:9px;vertical-align:-3px;background:#248a3d url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 10.5l3.5 3.5L15 7'/%3E%3C/svg%3E") center/cover}
+.n::before{background:#697386 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' stroke='%23fff' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M6 10h8'/%3E%3C/svg%3E") center/cover}
+
+/* aman */
+.dark{background:light-dark(#101828,#060b15);color:#fff}.dark .soft{color:#c3ccdb}
+.safe{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.safe svg{width:100%;height:auto;display:block}.safe text{font:600 17px Inter,sans-serif;fill:#fff}
+.dash{stroke-dasharray:2 15;animation:run 1.1s linear infinite}@keyframes run{to{stroke-dashoffset:-17}}
+.safe dl{margin:0}.safe dl div{padding:16px 0;border-top:1px solid #ffffff2e}.safe dl div:first-child{border:0;padding-top:0}.safe dd{color:#c3ccdb;font-size:16px}.safe dt{font-size:18px}
+
+/* unduh */
+.dl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(24px,4vw,56px)}
+.os{display:grid;gap:10px;align-content:start}
+.os button{display:grid;grid-template-columns:48px 1fr auto;gap:16px;align-items:center;text-align:left;border:2px solid var(--line);background:var(--card);border-radius:20px;padding:15px 18px;transition:border-color .2s,transform .2s var(--ease)}.os button:hover{transform:translateX(4px)}
+.os [aria-selected=true]{border-color:var(--blue);background:var(--sky)}.os b{display:block;font:700 19px "Inter Tight",Inter,sans-serif}.os small,.os em{font-size:14px;color:var(--soft);font-style:normal}
+.os svg{width:48px;height:48px}
+.box{border-radius:28px;background:var(--sky);padding:clamp(22px,3.2vw,40px)}
+.box ol{margin:22px 0;padding:0 0 0 22px}.box li{padding:5px 0 5px 6px}.box li::marker{font-weight:700;color:var(--link)}
+.cmd{display:flex;align-items:center;gap:8px;background:var(--card);border-radius:12px;padding:5px 5px 5px 14px;margin-top:8px}
 code{font:14px/1.5 ui-monospace,Consolas,monospace;overflow-wrap:anywhere;flex:1}
-.cmd button{font:600 14px Inter,sans-serif;min-height:44px;padding:0 14px;border:0;border-radius:9px;background:none;color:var(--link);cursor:pointer}.cmd button:hover{background:#0067e022}
+.cmd button{font-weight:600;font-size:14px;min-height:44px;padding:0 14px;border:0;border-radius:9px;background:none;color:var(--link);min-width:88px}.cmd button:hover{background:#0067e022}
+.box details{margin-top:18px}
 
-.how{background:var(--sun);color:#14181f}
-.steps{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
-.steps h3{margin:18px 0 6px}.steps svg{width:100%;height:auto;display:block}
-.how text{font:700 21px "Inter Tight",Inter,sans-serif}
+details{border-top:1px solid var(--skyline)}summary{cursor:pointer;padding:17px 0;font-weight:600;font-size:18px;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center}summary::-webkit-details-marker{display:none}
+summary::after{content:"";width:11px;height:11px;border:solid var(--link);border-width:0 2.5px 2.5px 0;rotate:45deg;margin:-6px 5px 0;flex:none;transition:rotate .3s var(--ease)}[open]>summary::after{rotate:225deg;margin-top:6px}
+details>:not(summary){margin:0 0 20px}details ul{padding-left:20px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(24px,5vw,72px);align-items:start}.two>div:last-child{border-bottom:1px solid var(--skyline)}
+summary span{font-weight:500;color:var(--soft);font-size:16px;margin-left:12px}.white details,.white .two>div:last-child{border-color:var(--line)}
+footer{background:var(--blue);color:#fff}footer a:not(.btn){color:#fff}
+footer .in{display:flex;flex-wrap:wrap;gap:26px 48px;align-items:end;justify-content:space-between}footer h2{max-width:16ch}footer .btns{margin:0}
+footer p{flex-basis:100%;max-width:none;border-top:1px solid #ffffff4d;padding-top:20px;font-size:15px;display:flex;flex-wrap:wrap;gap:6px 28px}
 
-.duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(30px,6vw,84px);align-items:center}
-.duo p{margin-top:16px}.duo ul,.sec ul{margin:20px 0 0;padding:0;list-style:none}
-.duo li,.sec li{padding:12px 0;border-top:1px solid var(--line)}
-.pair{display:grid;grid-template-columns:1fr 1fr;gap:clamp(14px,2.4vw,28px);background:var(--sky);border-radius:32px;padding:clamp(22px,4vw,48px) clamp(18px,4vw,48px) 0;height:clamp(340px,48vw,520px);overflow:clip}
-.pair .hp{align-self:start}.pair .hp+.hp{margin-top:44px}
-
-.pc{background:light-dark(#101828,#060b15);color:#fff}
-.pc .duo{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr)}.pc img{border-radius:14px}.pc li{border-color:#ffffff2e}
-.sec{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:20px 70px}.sec ul{margin:0}.sec li:first-child{border:0;padding-top:0}
-.sec li b{display:block;font-weight:600}
-.faq{background:var(--sky)}details{border-top:1px solid light-dark(#b5cdec,#2f4b77)}details:last-child{border-bottom:1px solid light-dark(#b5cdec,#2f4b77)}
-summary{cursor:pointer;padding:18px 0;font-weight:600;font-size:18px}details p{padding:0 0 20px}.faq h2{margin-bottom:26px}
-footer{background:var(--blue);color:#fff}footer a{color:#fff}footer .in{display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between}footer p{margin-top:8px}
-
-@media(max-width:820px){.top,.duo,.pc .duo,.sec{grid-template-columns:minmax(0,1fr)}.top{gap:16px}.sec{gap:24px}}
-@media(max-width:680px){.steps{grid-template-columns:minmax(0,1fr);gap:36px}.steps svg{max-width:340px}
- .dl li{grid-template-columns:minmax(0,1fr)}.dl .btn{justify-content:center}
- nav a{font-size:15px}nav b{flex-basis:100%}
- .stage{height:63vw}.lap{width:92%}.stage .hp{width:33%;top:22%}.f{left:62%;top:4%}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.f{animation:none;offset-distance:30%}.f:nth-of-type(2){offset-distance:60%}.f:nth-of-type(3){offset-distance:90%}}
+@supports(animation-timeline:view()){@media(prefers-reduced-motion:no-preference){.rise{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 70%}}}
+@keyframes rise{from{transform:translateY(54px)}}
+@media(max-width:1000px){.hero .in,.use,.safe,.dl,.calc,.two{grid-template-columns:minmax(0,1fr)}.stage{max-width:680px;margin:auto}.bar nav{gap:20px}.hero dl{margin-top:22px;padding-top:16px}}
+@media(max-width:760px){#buka{display:block}#menu{display:none;position:absolute;left:0;right:0;top:68px;background:#0059c4;padding:8px 16px 16px;box-shadow:0 14px 24px #001f4d4d}#menu.on{display:grid;gap:0;animation:pop .25s var(--ease)}#menu a{padding:12px 0;font-size:17px}table,tbody{display:block}thead{display:none}tr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 6px}tbody th{grid-column:1/-1;padding:16px 0 6px;color:var(--ink);font-weight:700;border:0}td{padding:9px 10px;border:0;font-size:15px;line-height:1.35}td::before{margin-right:6px!important}td::after{content:attr(data-l);display:block;font-size:13px;color:var(--soft);margin-top:3px}.best,tr:last-child .best{border-radius:12px}tbody tr{border-bottom:1px solid var(--line);padding-bottom:12px}}
+@media(max-width:560px){.stage{height:580px}.lap{inset:0 0 auto 0;height:342px}.lap .list,.lap .go,.lap .empty,.lap .pg{width:58%}.lap .ui{padding:12px}.fone{width:50%;height:330px;right:-4px}.fone .ui{padding:16px 9px 9px}
+ .lap .ask{place-items:start}.lap .ask div{padding:10px 12px;max-width:none}.lap .ask{padding:6px}.lap .ask strong{font-size:24px;margin:0}.lap .ask button{margin-top:5px}.lap .ask button:first-of-type{margin-top:6px}.asking .fone{transform:translateY(24px)}.fone{transition:transform .4s var(--ease)}
+ .fi{grid-template-columns:30px minmax(0,1fr) 18px;gap:7px;padding:5px 7px}.ico{width:30px;height:30px}.fi::after{width:18px;height:18px}
+ .shot{padding:26px 18px 0}.shot .d{margin-bottom:26px}.os em{display:none}.os button{grid-template-columns:44px 1fr}.box .btn{width:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,::before,::after{animation:none!important;transition:none!important}}
 </style></head><body>
 
-<header class="hero">
-<nav aria-label="Utama"><b><svg viewBox="0 0 72 72" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 26h40M44 14l12 12-12 12M56 46H16M28 34 16 46l12 12"/></svg>Oper</b>
-<a href="#cara">Cara pakai</a><a href="#fitur">Fitur</a><a href="#aman">Keamanan</a><a href="#unduh">Unduh</a></nav>
-<div class="top"><h1>Pindahkan file antara ponsel dan PC, langsung lewat Wi‑Fi yang sama</h1>
-<div><p>Buka Oper di keduanya, pilih file, lalu kirim. Tidak perlu kabel, akun, atau mengatur folder berbagi.</p>
-<div class="btns"><a class="btn" href="#unduh" id="utama">Unduh Oper</a><a class="btn alt" href="#cara">Lihat cara pakai</a></div></div></div>
-<div class="stage"><div class="lap"><div><img src="img/pc.webp" width="1500" height="1080" alt="Oper di PC sedang menerima foto dari ponsel, lengkap dengan persen, kecepatan, dan sisa waktu"></div></div>
-<div class="hp"><img src="img/cadangan.webp" width="620" height="1342" alt="Oper di ponsel sedang menyalin foto ke PC"></div>
-<span class="f" aria-hidden="true"><i style="background:#ff9500"></i><i></i><i></i></span><span class="f" aria-hidden="true"><i style="background:#0067e0"></i><i></i><i></i></span><span class="f" aria-hidden="true"><i style="background:#e0315d"></i><i></i><i></i></span></div>
-</header>
+<header class="bar"><nav aria-label="Utama"><b><svg viewBox="0 0 72 72" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 26h40M44 14l12 12-12 12M56 46H16M28 34 16 46l12 12"/></svg>Oper</b>
+<div id="menu"><a href="#kebutuhan">Kegunaan</a><a href="#waktu">Hitung waktu</a><a href="#banding">Perbandingan</a><a href="#aman">Keamanan</a><a href="#tanya">Bantuan</a></div><a class="btn" href="#unduh">Unduh</a><button id="buka" aria-expanded="false" aria-controls="menu" aria-label="Menu"><i></i></button></nav><div id="read"></div></header>
 
 <main>
-<section class="band" id="unduh"><div class="in"><h2>Unduh Oper <span id="versi">2.0</span></h2>
-<p class="soft">Pasang di ponsel dan di PC. Setelah itu Oper memberi tahu sendiri bila ada versi baru.</p>
-<ul class="dl">
-<li><div><h3>Android</h3><p>Android 7.0 atau lebih baru</p></div><p>Buka berkasnya di ponsel, lalu izinkan pemasangan dari sumber ini.</p><a class="btn" data-k="apk" href="https://raw.githubusercontent.com/alfirizki/oper-realese/240c143f5bb7d019bbb5a25d2255c2ca85a933f7/Oper-2.0.apk">Unduh APK, 10 MB</a></li>
-<li><div><h3>Windows</h3><p>Windows 10 atau 11, 64-bit</p></div><p>Bila muncul “Windows melindungi PC Anda”, pilih Info selengkapnya, lalu Tetap jalankan.</p><a class="btn" data-k="win" href="https://raw.githubusercontent.com/alfirizki/oper-realese/240c143f5bb7d019bbb5a25d2255c2ca85a933f7/Oper-2.0-Windows.exe">Unduh EXE, 34 MB</a></li>
-<li><div><h3>Ubuntu dan Debian</h3><p>Termasuk turunannya, 64-bit</p></div><div class="cmd"><code id="c-deb">sudo apt install ./oper-2.0-Ubuntu-Debian.deb</code><button data-c="c-deb">Salin</button></div><a class="btn" data-k="deb" href="https://raw.githubusercontent.com/alfirizki/oper-realese/240c143f5bb7d019bbb5a25d2255c2ca85a933f7/oper-2.0-Ubuntu-Debian.deb">Unduh DEB, 37 MB</a></li>
-<li><div><h3>Fedora</h3><p>64-bit</p></div><div class="cmd"><code id="c-rpm">sudo dnf install ./oper-2.0-Fedora.rpm</code><button data-c="c-rpm">Salin</button></div><a class="btn" data-k="rpm" href="https://raw.githubusercontent.com/alfirizki/oper-realese/240c143f5bb7d019bbb5a25d2255c2ca85a933f7/oper-2.0-Fedora.rpm">Unduh RPM, 37 MB</a></li>
-</ul></div></section>
+<section class="hero band"><div class="in">
+<div><h1>Pindahkan file antara ponsel dan PC, langsung lewat Wi‑Fi yang sama</h1>
+<p>Buka Oper di keduanya, pilih file, lalu kirim. Tidak perlu kabel, akun, atau mengatur folder berbagi.</p>
+<div class="btns"><a class="btn sun" href="#unduh" id="utama">Unduh Oper</a><a class="btn alt" href="#kebutuhan">Lihat kegunaannya</a></div>
+<dl><dt>Ponsel</dt><dd>Android 7.0 atau lebih baru</dd><dt>PC</dt><dd>Windows 10 dan 11, Ubuntu, Debian, Fedora</dd><dt>Versi</dt><dd><span class="versi">2.0</span></dd></dl></div>
+<div id="demo"><div class="seg" role="group" aria-label="Arah kiriman"><button id="d-hp" aria-pressed="true">Ponsel ke PC</button><button id="d-pc" aria-pressed="false">PC ke ponsel</button></div>
+<div class="stage" id="stage"><div class="lap"><div class="scr"><div class="ui" id="ui-pc"></div></div></div><div class="fone"><div class="ui" id="ui-hp"></div></div></div>
+<p id="say" aria-live="polite"></p></div>
+</div></section>
 
-<section class="band how" id="cara"><div class="in"><h2>Tiga langkah, dan hanya sekali mencocokkan kode</h2>
-<ol class="steps">
-<li><svg viewBox="0 0 340 170" aria-hidden="true"><rect x="22" y="30" width="176" height="112" rx="10" fill="#15181d"/><rect x="30" y="38" width="160" height="96" rx="4" fill="#fff"/><path d="M4 142h212l-12 12H16z" fill="#8a93a3"/><rect x="40" y="48" width="46" height="8" rx="4" fill="#0067e0"/><rect x="40" y="66" width="62" height="56" rx="7" fill="#cfe2ff"/><rect x="110" y="66" width="70" height="24" rx="7" fill="#cfe2ff"/><rect x="110" y="98" width="70" height="24" rx="7" fill="#0067e0"/><rect x="252" y="18" width="74" height="138" rx="14" fill="#15181d"/><rect x="258" y="24" width="62" height="126" rx="9" fill="#fff"/><rect x="266" y="36" width="46" height="40" rx="7" fill="#cfe2ff"/><rect x="266" y="86" width="46" height="9" rx="4" fill="#0067e0"/><g fill="none" stroke="#0067e0" stroke-width="6" stroke-linecap="round"><path d="M224 98a10 10 0 0 0 0-14M234 107a24 24 0 0 0 0-32"/></g></svg><h3>Buka Oper di keduanya</h3><p>Ponsel dan PC saling menemukan selama berada di jaringan yang sama. Hotspot ponsel juga bisa.</p></li>
-<li><svg viewBox="0 0 340 170" aria-hidden="true"><g transform="rotate(-5 80 90)"><rect x="24" y="34" width="112" height="104" rx="14" fill="#fff"/><rect x="38" y="48" width="84" height="58" rx="8" fill="#ff9500"/><path d="M38 98l24-26 18 18 12-11 30 27H46a8 8 0 0 1-8-8z" fill="#c25e00"/><circle cx="104" cy="64" r="8" fill="#fff"/><rect x="38" y="116" width="58" height="8" rx="4" fill="#c9d1dd"/></g><g transform="rotate(6 190 90)"><rect x="138" y="28" width="100" height="116" rx="14" fill="#fff"/><path d="M154 50h50M154 66h66M154 82h66M154 98h44" stroke="#0067e0" stroke-width="7" stroke-linecap="round"/><rect x="154" y="116" width="50" height="10" rx="5" fill="#c9d1dd"/></g><rect x="240" y="60" width="86" height="60" rx="30" fill="#0067e0"/><path d="M265 90h34M287 77l13 13-13 13" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Pilih, lalu kirim</h3><p>Dari ponsel, pilih foto, dokumen, atau aplikasi. Dari PC, seret file atau satu folder penuh ke jendela Oper.</p></li>
-<li><svg viewBox="0 0 340 170" aria-hidden="true"><rect x="10" y="40" width="146" height="90" rx="16" fill="#15181d"/><rect x="18" y="48" width="130" height="74" rx="10" fill="#fff"/><text x="83" y="93" text-anchor="middle" fill="#101828">482 913</text><rect x="184" y="40" width="146" height="90" rx="16" fill="#15181d"/><rect x="192" y="48" width="130" height="74" rx="10" fill="#fff"/><text x="257" y="93" text-anchor="middle" fill="#101828">482 913</text><circle cx="170" cy="85" r="25" fill="#248a3d" stroke="#ffd60a" stroke-width="6"/><path d="M159 86l8 8 14-17" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Cocokkan kodenya</h3><p>Pilih “Selalu terima dari ponsel ini” di PC. Setelah itu kiriman dari ponsel masuk tanpa bertanya lagi.</p></li>
-</ol></div></section>
+<section class="band" id="kebutuhan"><div class="in"><div class="head"><h2>Apa yang ingin Anda pindahkan?</h2><p class="soft">Pilih keperluan Anda untuk melihat langkahnya di aplikasi. Isi layar memakai data contoh.</p></div>
+<div class="tabs" role="tablist" aria-label="Keperluan" id="tabs"></div><div class="use" id="use" role="tabpanel" tabindex="-1"></div></div></section>
 
-<section class="band" id="fitur"><div class="in duo"><div class="pair"><div class="hp"><img src="img/pindah.webp" width="620" height="1342" alt="Layar Pindah HP: pilih foto, dokumen, kontak, dan aplikasi yang dipindahkan"></div><div class="hp"><img src="img/dekat.webp" width="620" height="1342" alt="Layar berbagi ke ponsel lain yang memakai Oper"></div></div>
-<div><h2>Ganti ponsel atau berbagi ke teman, tanpa PC</h2><p class="soft">Dua ponsel yang memakai Oper bisa saling mengirim langsung.</p>
-<ul><li><b>Pindah HP</b> membawa foto, musik, dokumen, kontak, dan aplikasi sekaligus. Chat dan login di dalam aplikasi tidak ikut.</li><li><b>Kode QR</b> menyambungkan dua ponsel, bahkan saat tidak ada Wi‑Fi.</li><li><b>Aplikasi terpasang</b> bisa dikirim atau disimpan sebagai APK.</li><li><b>Kiriman yang terputus</b> dilanjutkan dari bagian terakhir.</li></ul></div></div></section>
+<section class="band sky" id="waktu"><div class="in"><div class="head rise"><h2>Hitung perkiraan waktunya</h2><p class="soft">Geser ukuran file dan pilih jaringan Anda.</p></div>
+<div class="calc"><div>
+<label class="lab" for="size">Ukuran file <output id="o-size"></output></label><input type="range" id="size" min="0" max="100" value="48">
+<div class="pick" id="preset" style="margin:4px 0 30px"></div>
+<fieldset><legend>Jaringan di rumah atau kantor</legend><div class="pick" id="net"></div></fieldset>
+<label class="lab" for="up">Kecepatan unggah internet <output id="o-up"></output></label><input type="range" id="up" min="2" max="100" value="20"></div>
+<div class="res"><p>Lewat Oper sekitar</p><strong id="t-main" aria-live="polite"></strong>
+<div class="bars"><p><span>Oper, antar perangkat</span><b id="t-a"></b></p><i id="b-a" style="--c:#ffd60a"></i><p><span>Unggah dulu ke internet</span><b id="t-b"></b></p><i id="b-b" style="--c:#fff"></i></div>
+<small>Ini hitungan dari kecepatan jaringan yang Anda pilih, bukan hasil pengukuran Oper. Waktu nyata bergantung pada router, jarak, dan penyimpanan. Waktu mengunduh kembali dari internet belum termasuk.</small></div></div></div></section>
 
-<section class="band pc"><div class="in duo"><img src="img/pc-gelap.webp" width="1300" height="936" alt="Jendela Oper di PC dalam mode gelap dengan daftar file dan ponsel tujuan">
-<div><h2>PC jadi tempat aman untuk foto ponsel</h2><p>Cadangan berjalan otomatis selama ponsel di Wi‑Fi yang sama dan Oper terbuka di PC.</p>
-<ul><li>Foto disusun per bulan, dan hanya file baru yang disalin.</li><li>Media WhatsApp, dokumen, dan folder lain bisa ikut.</li><li>Menghapus foto di ponsel tidak menghapus salinannya di PC.</li><li>PC tidak bisa dipasangi aplikasi? Isi ponsel tetap bisa dibuka lewat File Explorer.</li></ul></div></div></section>
+<section class="band" id="banding"><div class="in"><div class="head rise"><h2>Tiga cara menyambungkan ponsel dan PC</h2><p class="soft">Memasang Oper di PC memberi fitur paling lengkap. Dua cara lain berguna bila PC tidak boleh dipasangi aplikasi.</p></div>
+<table><thead><tr><th></th><th class="best">Oper di PC<small>Disarankan</small></th><th>File Explorer<small>Lewat Wi‑Fi</small></th><th>Kabel USB<small>Tanpa jaringan</small></th></tr></thead><tbody id="tb"></tbody></table><p class="note">Tanpa Oper di PC, cadangan otomatis tetap bisa dipakai lewat folder berbagi Windows yang diatur sekali di PC.</p></div></section>
 
-<section class="band" id="aman"><div class="in sec"><div><h2>File Anda tidak mampir ke server mana pun</h2></div>
-<ul><li><b>Langsung antar perangkat</b><span class="soft">File berpindah di jaringan lokal Anda, tidak lewat internet.</span></li><li><b>Terenkripsi antar Oper</b><span class="soft">Setiap kiriman dari Oper ke Oper memakai kunci baru, dan kode enam angka memastikan lawannya benar.</span></li><li><b>Tanpa akun</b><span class="soft">Oper hanya menghubungi internet untuk memeriksa versi baru, tanpa mengirim data Anda.</span></li><li><b>Hati-hati dengan File Explorer</b><span class="soft">Akses lewat File Explorer memakai FTP yang tidak terenkripsi. Pakai hanya di jaringan yang Anda percaya.</span></li></ul></div></section>
+<section class="band dark" id="aman"><div class="in"><div class="head rise"><h2>File Anda tidak mampir ke server mana pun</h2></div><div class="safe">
+<svg viewBox="0 0 560 400" role="img" aria-label="File berpindah dari ponsel ke router lalu ke PC, sedangkan jalur ke internet tidak dipakai"><rect x="10" y="150" width="540" height="240" rx="32" fill="#1c2a44"/><text x="36" y="186">Jaringan Anda</text>
+<path d="M130 290h300" stroke="#7db8ff" stroke-width="8" stroke-linecap="round" class="dash"/>
+<path d="M280 232V110" stroke="#697386" stroke-width="5" stroke-linecap="round" stroke-dasharray="1 13"/>
+<path d="M232 96a28 28 0 0 1 3-56 42 42 0 0 1 80-8 33 33 0 0 1 12 64z" fill="#3a4a68"/><text x="280" y="76" text-anchor="middle">Internet</text>
+<circle cx="280" cy="150" r="20" fill="#e5484d"/><path d="M272 142l16 16M288 142l-16 16" stroke="#fff" stroke-width="5" stroke-linecap="round"/><text x="314" y="138">File tidak lewat sini</text>
+<rect x="62" y="222" width="78" height="138" rx="16" fill="#0b1220" stroke="#8d96a5" stroke-width="4"/><rect x="74" y="238" width="54" height="50" rx="8" fill="#ffd60a"/><rect x="74" y="298" width="54" height="10" rx="5" fill="#0067e0"/><rect x="74" y="316" width="34" height="10" rx="5" fill="#3a4a68"/>
+<rect x="222" y="266" width="116" height="48" rx="14" fill="#e8edf5"/><path d="M242 266v-36M318 266v-36" stroke="#e8edf5" stroke-width="8" stroke-linecap="round"/><circle cx="246" cy="290" r="5" fill="#2fb350"/><circle cx="264" cy="290" r="5" fill="#2fb350"/><circle cx="282" cy="290" r="5" fill="#0067e0"/><text x="280" y="346" text-anchor="middle">Router</text>
+<rect x="394" y="232" width="134" height="92" rx="10" fill="#0b1220" stroke="#8d96a5" stroke-width="4"/><rect x="406" y="244" width="44" height="56" rx="6" fill="#ffd60a"/><rect x="458" y="244" width="58" height="24" rx="6" fill="#3a4a68"/><rect x="458" y="276" width="58" height="24" rx="6" fill="#0067e0"/><path d="M378 328h166l-12 14H390z" fill="#8d96a5"/>
+<g id="lock"><circle cx="180" cy="290" r="19" fill="#248a3d"/><path d="M173 288v-5a7 7 0 0 1 14 0v5" stroke="#fff" stroke-width="3.5" fill="none"/><rect x="170" y="287" width="20" height="13" rx="3" fill="#fff"/><animateTransform attributeName="transform" type="translate" values="0 0;200 0;200 0" keyTimes="0;.8;1" dur="3.4s" repeatCount="indefinite"/></g></svg>
+<dl><div><dt>Terenkripsi di setiap kiriman</dt><dd>Dari Oper ke Oper, isi file dikunci dengan AES‑GCM. Kuncinya dibuat baru lewat pertukaran ECDH P‑256.</dd></div><div><dt>Kode enam angka</dt><dd>Kode yang sama di kedua layar memastikan Anda tersambung ke perangkat yang benar.</dd></div><div><dt>Tanpa akun</dt><dd>Oper hanya menghubungi internet untuk memeriksa dan mengunduh versi baru.</dd></div><div><dt>Izin yang diminta di Android</dt><dd>Akses file untuk membaca dan menyimpan kiriman. Kamera hanya untuk memindai QR, dan kontak hanya bila Anda menyertakannya di Pindah HP.</dd></div><div><dt>Yang perlu diwaspadai</dt><dd>Akses lewat File Explorer memakai FTP yang tidak terenkripsi. Pakai hanya di jaringan yang Anda percaya.</dd></div></dl></div></div></section>
 
-<section class="band faq"><div class="in"><h2>Yang sering ditanyakan</h2>
-<details open><summary>PC atau ponsel saya tidak muncul. Apa yang harus diperiksa?</summary><p>Pastikan Oper terbuka di keduanya dan keduanya di Wi‑Fi yang sama. Jaringan tamu di kantor atau kafe sering melarang perangkat saling terhubung. Coba pakai hotspot ponsel.</p></details>
+<section class="band" id="unduh"><div class="in"><div class="head rise"><h2>Unduh Oper <span class="versi">2.0</span></h2><p class="soft">Pasang di ponsel dan di PC. Setelah itu Oper memberi tahu sendiri bila ada versi baru.</p></div>
+<div class="dl"><div class="os" role="tablist" aria-label="Perangkat" aria-orientation="vertical" id="os"></div>
+<div class="box" id="box" role="tabpanel"><h3 id="x-t"></h3><ol id="x-s"></ol><div id="x-c" class="cmd"><code id="c-cmd"></code><button data-c="c-cmd">Salin</button></div>
+<a class="btn" id="x-a" href="https://github.com/alfirizki/oper-realese" style="margin-top:18px"></a>
+<details><summary>Periksa keaslian berkas</summary><div><p>Jalankan perintah ini di folder unduhan, lalu cocokkan hasilnya dengan SHA‑256 di bawah.</p><div class="cmd"><code id="c-chk"></code><button data-c="c-chk">Salin</button></div><div class="cmd"><code id="c-sha"></code><button data-c="c-sha">Salin</button></div></div></details></div></div></div></section>
+
+<section class="band sky" id="tanya"><div class="in two"><div><h2>Yang sering ditanyakan</h2><p class="soft" style="margin-top:12px">Mulai dari yang paling sering: perangkat tidak saling menemukan.</p></div><div>
+<details open><summary>PC atau ponsel saya tidak muncul</summary><p>Pastikan Oper terbuka di keduanya dan keduanya di Wi‑Fi yang sama. Jaringan tamu di kantor atau kafe sering melarang perangkat saling terhubung. Coba pakai hotspot ponsel. Di Windows, izinkan Oper bila firewall bertanya.</p></details>
 <details><summary>Apakah kuota internet terpakai?</summary><p>Tidak untuk memindahkan file. Internet hanya dipakai saat mengunduh Oper dan memeriksa pembaruan.</p></details>
-<details><summary>Seberapa besar file yang bisa dikirim?</summary><p>Oper tidak membatasi ukuran file. Batasnya adalah ruang kosong di perangkat penerima, dan paling banyak 200.000 file sekali kirim.</p></details>
-<details><summary>Apakah ada untuk iPhone atau Mac?</summary><p>Belum. Oper tersedia untuk Android, Windows, Ubuntu, Debian, dan Fedora.</p></details></div></section>
+<details><summary>Di mana file yang diterima?</summary><p>Di PC, buka Download lalu folder Dari Oper. Di aplikasi ada juga tombol Buka folder kiriman.</p></details>
+<details><summary>Apakah chat WhatsApp ikut pindah?</summary><p>Tidak. Yang ikut hanya foto, video, dan dokumen WhatsApp. Untuk chat, pakai fitur pindah atau cadangan dari WhatsApp sendiri.</p></details>
+<details><summary>Seberapa besar file yang bisa dikirim?</summary><p>Oper tidak membatasi ukuran file. Batasnya ruang kosong di perangkat penerima, dan paling banyak 200.000 file sekali kirim.</p></details>
+<details><summary>Kenapa Windows menampilkan peringatan?</summary><p>Windows memperingatkan aplikasi yang belum dikenalnya. Unduh hanya dari halaman ini, lalu pilih Info selengkapnya dan Tetap jalankan.</p></details>
+<details><summary>Apakah ada untuk iPhone atau Mac?</summary><p>Belum. Oper tersedia untuk Android, Windows, Ubuntu, Debian, dan Fedora.</p></details></div></div></section>
+
+<section class="band white" id="versi"><div class="in two"><div><h2>Yang baru di tiap versi</h2></div><div id="log"></div></div></section>
 </main>
 
-<footer class="band"><div class="in"><div><h2>Oper</h2><p>Dibuat oleh Symdig, System Digital Teknologi</p></div><div class="btns" style="margin:0"><a class="btn" href="#unduh">Unduh Oper</a><a class="btn alt" href="https://github.com/alfirizki/oper-realese">Semua berkas di GitHub</a></div></div></footer>
+<footer class="band"><div class="in"><h2>Coba kirim file pertama Anda</h2><div class="btns"><a class="btn sun" href="#unduh">Unduh Oper</a><a class="btn alt" href="https://github.com/alfirizki/oper-realese">Semua berkas di GitHub</a></div>
+<p><span>Dibuat oleh Symdig, System Digital Teknologi</span><span>Oper <span class="versi">2.0</span></span></p></div></footer>
 
 <script>{
-const $=s=>document.querySelector(s);
-for(const b of document.querySelectorAll('[data-c]'))b.onclick=async()=>{const c=$('#'+b.dataset.c);let t='Tersalin';try{await navigator.clipboard.writeText(c.textContent)}catch{getSelection().selectAllChildren(c);t='Tekan Ctrl+C'}b.textContent=t;setTimeout(()=>b.textContent='Salin',2000)};
-// Tombol utama langsung menunjuk berkas yang cocok untuk perangkat ini.
-const ua=navigator.userAgent,k=/Android/.test(ua)?'apk':/Windows/.test(ua)?'win':null;
-const main=()=>{if(k){$('#utama').href=$(`[data-k=${k}]`).href;$('#utama').textContent=k=='apk'?'Unduh untuk Android':'Unduh untuk Windows'}};main();
-// Bila halaman ini ditaruh di situs sendiri, tautannya mengikuti versi terbaru.
+const $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)],calm=matchMedia('(prefers-reduced-motion:reduce)').matches,wait=ms=>new Promise(r=>setTimeout(r,ms));
+const svg=p=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;
+const I={foto:['#d6204e',svg('<rect x="4" y="4" width="16" height="16" rx="3"/><circle cx="9" cy="9.5" r="1.5"/><path d="M5 18l5-5 3 3 3-3 4 4"/>')],vid:['#0067e0',svg('<rect x="3" y="6" width="12" height="12" rx="3"/><path d="M15 11l6-3v8l-6-3"/>')],dok:['#5b6472',svg('<path d="M6 3h8l4 4v14H6zM9 12h6M9 16h6"/>')],lagu:['#b85c00',svg('<path d="M9 18V6l10-2v12"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="16" r="2"/>')],map:['#248a3d',svg('<path d="M3 6h7l2 3h9v10H3z"/>')]};
+const ico=t=>`<span class="ico" style="background:${I[t][0]}">${I[t][1]}</span>`;
+
+/* simulasi kirim: src memilih, dst menerima */
+const F={hp:[['foto','Pantai.jpg',4],['vid','Liburan.mp4',90],['dok','Tiket.pdf',2]],pc:[['dok','Laporan.pdf',3],['map','Foto wisuda',240],['lagu','Lagu.mp3',5]]};
+const S={src:'hp',sel:new Set([0]),step:'pilih',p:0,trust:false,got:{hp:[],pc:[]},auto:!calm,run:0};
+const other=()=>S.src=='hp'?'pc':'hp',mb=n=>n+' MB',sum=()=>[...S.sel].reduce((a,i)=>a+F[S.src][i][2],0);
+const row=([t,n,m],i,b)=>b?`<button class="fi" data-i="${i}" aria-pressed="${S.sel.has(i)}">${ico(t)}<span><b>${n}</b>${mb(m)}</span></button>`:`<div class="fi done">${ico(t)}<span><b>${n}</b>${mb(m)}</span></div>`;
+const view=w=>{const from=w==S.src,name=w=='pc'?'Berbagi':'Transfer';let h=`<h3>${name}</h3><small>${w=='pc'?'Laptop Ani':'Galaxy A54'}</small>`;
+ const prog=`<div class="pg"><b class="pc">0%</b><i></i></div>`;
+ if(from)h+=S.step=='kirim'?prog+`<div class="list">${[...S.sel].map(i=>row(F[w][i])).join('').replaceAll(' done','')}</div>`:S.step=='tanya'?`<div class="pg" style="text-align:center"><b>482 913</b><p style="font-size:13px;line-height:1.35">Cocokkan dengan kode di ${w=='hp'?'PC':'ponsel'}</p></div>`:`<div class="list">${F[w].map((f,i)=>row(f,i,1)).join('')}</div><button class="go" ${S.sel.size?'':'disabled'}>${S.sel.size?`Kirim ${S.sel.size} file`:'Pilih file dulu'}</button>`;
+ else{const g=S.got[w].slice(0,S.step=='kirim'?2:3);h+=(S.step=='kirim'?prog:'')+(g.length?`<div class="list">${g.map(f=>row(f)).join('')}</div>`:S.step=='kirim'?'':'<div class="empty">Kiriman akan muncul di sini</div>');
+  if(S.step=='tanya')h+=`<div class="ask" role="group" aria-label="Permintaan kirim"><div><p><b>${w=='pc'?'Galaxy A54':'Laptop Ani'}</b> ingin mengirim ${S.sel.size} file, ${mb(sum())}</p><strong>482 913</strong><button data-a="2">Selalu terima</button><button data-a="1">Terima sekali ini</button><button data-a="0">Tolak</button></div></div>`}
+ return h};
+const talk={pilih:()=>S.auto?'Contoh sedang berjalan. Ketuk layarnya untuk mencoba sendiri.':`Coba sendiri: pilih file di ${S.src=='hp'?'ponsel':'laptop'}, lalu tekan Kirim.`,tanya:()=>`Kiriman pertama meminta persetujuan. Kodenya sama di kedua layar, jadi aman diterima.`,kirim:()=>S.trust?'Perangkat ini sudah dipercaya, jadi file langsung masuk tanpa bertanya.':'File berpindah langsung antar perangkat.',selesai:()=>(S.trust?'Sampai. Kiriman berikutnya tidak akan meminta kode lagi. ':'Sampai. Kiriman berikutnya tetap meminta persetujuan. ')+'<button id="lagi">Kirim lagi</button>',tolak:()=>'Kiriman ditolak, tidak ada file yang tersimpan. <button id="lagi">Coba lagi</button>'};
+const draw=()=>{for(const w of['pc','hp'])$('#ui-'+w).innerHTML=view(w);$('#say').innerHTML=talk[S.step]();$('#stage').classList.toggle('asking',S.step=='tanya'&&S.src=='hp');for(const w of['hp','pc'])$('#d-'+w).setAttribute('aria-pressed',S.src==w)};
+const fly=f=>{if(calm)return;const st=$('#stage').getBoundingClientRect(),a=$('#ui-'+S.src).getBoundingClientRect(),b=$('#ui-'+other()).getBoundingClientRect(),e=document.createElement('span');
+ e.className='ico fly';e.style.cssText+=`background:${I[f[0]][0]};width:46px;height:46px`;e.innerHTML=I[f[0]][1];$('#stage').append(e);
+ const at=(r,w)=>[r.left-st.left+r.width*(w=='pc'?.3:.42),r.top-st.top+r.height*.45],[x,y]=at(a,S.src),[u,v]=at(b,other());
+ const q=t=>{const k=1-t;return`translate(${k*x+t*u}px,${k*y+t*v-Math.sin(Math.PI*t)*130}px)`};
+ e.animate([0,.2,.4,.6,.8,1].map(t=>({transform:q(t)+` rotate(${(t-.5)*24}deg) scale(${t==0||t==1?.6:1})`,opacity:t==0||t==1?0:1})),{duration:1000,easing:'ease-in-out'}).onfinish=()=>e.remove()};
+const send=async()=>{const id=++S.run,dst=other(),fs=[...S.sel].map(i=>F[S.src][i]);S.step='kirim';draw();const T=calm?300:900+fs.length*700,t0=performance.now();let n=0;
+ const tick=()=>{if(id!=S.run)return;const p=Math.min(1,(performance.now()-t0)/T);while(n<fs.length*2&&p>=n/(fs.length*2+1)){fly(fs[n%fs.length]);n++}
+  all('#demo .pg').forEach(e=>{e.style.setProperty('--p',p);e.querySelector('.pc').textContent=Math.round(p*100)+'%'});
+  if(p<1)return requestAnimationFrame(tick);S.got[dst]=[...fs,...S.got[dst].filter(f=>!fs.includes(f))];S.step='selesai';S.sel.clear();draw()};requestAnimationFrame(tick)};
+const ask=()=>{if(!S.sel.size)return;if(S.trust)send();else{S.step='tanya';draw()}};
+const answer=a=>{if(a==0){S.step='tolak';S.sel.clear()}else{S.trust=a==2;send();return}draw()};
+const mine=()=>{if(S.auto){S.auto=false;S.run++;S.step='pilih';S.trust=false;S.got={hp:[],pc:[]};S.sel=new Set([0]);draw();return true}};
+$('#demo').addEventListener('click',e=>{const b=e.target.closest('button'),i=b?.dataset.i,a=b?.dataset.a,go=b?.classList.contains('go'),id=b?.id;if(!b&&!e.target.closest('.stage'))return;const first=mine();if(!b)return;
+ if(id=='d-hp'||id=='d-pc'){S.run++;S.src=id.slice(2);S.sel=new Set([0]);S.step='pilih'}
+ else if(id=='lagi'){S.sel=new Set([S.src=='hp'?1:0]);S.step='pilih'}
+ else if(i!=null){if(!first||i!=0)S.sel.has(+i)?S.sel.delete(+i):S.sel.add(+i);if(S.step!='kirim')S.step='pilih'}
+ else if(go)return ask();else if(a!=null)return first?0:answer(+a);
+ draw();if(i!=null)$(`#ui-${S.src} [data-i="${i}"]`)?.focus({preventScroll:true})});
+draw();
+(async()=>{const on=()=>S.auto;if(!on())return;await wait(1400);if(!on())return;S.sel.add(1);draw();await wait(1100);if(!on())return;ask();await wait(2600);if(!on())return;answer(2);await wait(3400);while(on()&&S.step=='kirim')await wait(300);if(!on())return;S.auto=false})();
+
+/* kegunaan */
+const U=[
+['Foto ke PC','d','pc','Kirim foto dan video ke PC','Kualitas aslinya tetap karena file disalin apa adanya.',['Di ponsel, buka Transfer lalu Oper lain','Pilih foto, video, dokumen, atau satu folder','Ketuk nama PC Anda, lalu cocokkan kode bila diminta'],'Kiriman masuk ke Download, folder Dari Oper. Bila terputus, file besar dilanjutkan dari bagian terakhir.'],
+['File ke ponsel','d','pc-kirim','Kirim file dari PC ke ponsel','Cocok untuk film, dokumen kerja, atau folder musik.',['Seret file atau folder ke jendela Oper di PC','Pilih satu atau beberapa ponsel sekaligus','Terima di ponsel'],'Teks dan tautan juga bisa dikirim, tanpa membuat file dulu.'],
+['Cadangan otomatis','p','cadangan','Cadangkan foto ke PC tanpa diingat-ingat','Diperiksa sekitar tiap 30 menit selama ponsel di Wi‑Fi yang sama dan Oper terbuka di PC.',['Kirim satu file ke PC dan pilih Selalu terima dari ponsel ini','Di Cadangan ke PC, nyalakan Cadangkan otomatis','Pilih yang ikut: foto kamera, media WhatsApp, dokumen'],'Foto disusun per bulan dan hanya file baru yang disalin. Menghapus foto di ponsel tidak menghapus salinannya di PC.'],
+['Pindah HP','p','pindah','Pindahkan isi ponsel lama ke yang baru','Foto, musik, dokumen, kontak, dan aplikasi dalam satu kiriman.',['Pasang Oper di kedua ponsel, lalu buka Pindah HP','Di ponsel baru, tampilkan kode QR','Di ponsel lama, pilih isinya lalu pindai kodenya'],'Chat dan login di dalam aplikasi tidak ikut.'],
+['Ke ponsel teman','p','dekat','Berbagi ke ponsel lain, juga tanpa Wi‑Fi','Kedua ponsel hanya perlu Oper.',['Pilih file, folder, teks, atau aplikasi','Penerima membuka Terima lewat QR','Pindai kodenya dari ponsel pengirim'],'Tidak ada Wi‑Fi? Nyalakan Buat jaringan sendiri di ponsel penerima.'],
+['Aplikasi APK','p','aplikasi','Simpan atau kirim aplikasi terpasang','Berguna saat ponsel tujuan tidak bisa mengunduh dari toko aplikasi.',['Buka Transfer lalu Aplikasi terpasang','Pilih aplikasinya','Simpan sebagai APK, atau kirim ke ponsel lain'],'Data di dalam aplikasi tidak ikut. Aplikasi berbayar tetap memeriksa akun pembelinya.'],
+['PC tanpa instal','p','wifi','Buka isi ponsel dari File Explorer','Untuk PC kantor atau warnet yang tidak bisa dipasangi aplikasi.',['Di ponsel, buka Hubungkan lalu nyalakan Bisa dibuka dari PC','Ketik alamat yang tampil di bilah alamat File Explorer','Izinkan di ponsel'],'Sambungan ini tidak terenkripsi. Dengan kabel USB, alamat dan Wi‑Fi tidak diperlukan.']];
+const tabs=(box,n,pick)=>{const bs=[...box.children];const go=(i,f)=>{bs.forEach((b,j)=>{b.setAttribute('aria-selected',i==j);b.tabIndex=i==j?0:-1});pick(i);if(f){bs[i].focus({preventScroll:true});box.scrollTo?.({left:bs[i].offsetLeft-box.offsetLeft-40,behavior:calm?'auto':'smooth'})}};
+ bs.forEach((b,i)=>{b.onclick=()=>go(i,1);b.onkeydown=e=>{const d={ArrowRight:1,ArrowDown:1,ArrowLeft:-1,ArrowUp:-1}[e.key];if(d){e.preventDefault();go((i+d+n)%n,1)}}});return go};
+$('#tabs').innerHTML=U.map(u=>`<button role="tab" id="u-${u[2]}">${u[0]}</button>`).join('');
+tabs($('#tabs'),U.length,i=>{const[t,k,img,h,p,s,n]=U[i];$('#use').setAttribute('aria-labelledby','u-'+img);$('#use').innerHTML=`<div class="shot"><img class="${k}" src="img/${img}.webp" alt="Layar Oper: ${t}"></div><div><h3>${h}</h3><p class="soft">${p}</p><ol>${s.map(x=>`<li>${x}</li>`).join('')}</ol><p class="note">${n}</p></div>`})(0);
+U.forEach(u=>new Image().src=`img/${u[2]}.webp`);
+
+/* waktu */
+const N=[['Wi‑Fi 2,4 GHz',5],['Wi‑Fi 5 GHz',30],['5 GHz dan PC berkabel',50]],P=[['200 foto',800],['Film',4000],['Isi ponsel',64000]];let net=1;
+const nf=(n,d=0)=>n.toLocaleString('id-ID',{maximumFractionDigits:d}),toMB=v=>{const n=100*Math.pow(2000,v/100);return n<1000?Math.round(n/10)*10:n<10000?Math.round(n/100)*100:Math.round(n/1000)*1000},toV=m=>Math.log(m/100)/Math.log(2000)*100;
+const dur=s=>s<60?`${Math.max(1,Math.round(s))} detik`:s<3570?`${Math.round(s/60)} menit`:s<86400?`${nf(s/3600,1)} jam`:`${nf(s/86400,1)} hari`;
+$('#net').innerHTML=N.map((n,i)=>`<button id="n-${i}">${n[0]}, sekitar ${n[1]} MB/dtk</button>`).join('');$('#preset').innerHTML=P.map((p,i)=>`<button id="p-${i}">${p[0]}, ${p[1]<1000?p[1]+' MB':p[1]/1000+' GB'}</button>`).join('');
+const size=$('#size'),up=$('#up');let exact=0;
+const calc=()=>{const m=exact||toMB(+size.value),a=m/N[net][1],b=m*8/up.value,x=Math.max(a,b);$('#o-size').textContent=m<1000?m+' MB':nf(m/1000,1)+' GB';$('#o-up').textContent=up.value+' Mbps';size.style.setProperty('--v',size.value+'%');up.style.setProperty('--v',(up.value-2)/98*100+'%');
+ $('#t-main').textContent=$('#t-a').textContent=dur(a);$('#t-b').textContent=dur(b);$('#b-a').style.setProperty('--w',Math.max(2,a/x*100)+'%');$('#b-b').style.setProperty('--w',Math.max(2,b/x*100)+'%');
+ N.forEach((_,i)=>$('#n-'+i).setAttribute('aria-pressed',i==net));P.forEach((p,i)=>$('#p-'+i).setAttribute('aria-pressed',p[1]==m))};
+N.forEach((_,i)=>$('#n-'+i).onclick=()=>{net=i;calc()});P.forEach((p,i)=>$('#p-'+i).onclick=()=>{exact=p[1];size.value=toV(p[1]);calc()});size.oninput=()=>{exact=0;calc()};up.oninput=calc;exact=4000;size.value=toV(4000);calc();
+
+/* tabel: y ya, n tidak, t teks */
+const H=['Oper di PC','File Explorer','Kabel USB'];
+$('#tb').innerHTML=[['Pasang aplikasi di PC','tSekali saja','tTidak perlu','tTidak perlu'],['Yang disiapkan','tCocokkan kode sekali','tKetik alamat, izinkan di ponsel','tTancapkan kabel, pilih transfer file'],['Kirim dua arah','yYa','yYa','yYa'],['Terenkripsi','yYa','nTidak','tTidak lewat jaringan'],['Dilanjutkan setelah putus','yYa','nTidak','nTidak'],['Cadangan otomatis','yYa','nTidak','nTidak'],['Kirim teks dan tautan','yYa','nTidak','nTidak']].map(([h,...c])=>`<tr><th scope="row">${h}</th>${c.map((x,i)=>`<td class="${x[0]}${i?'':' best'}" data-l="${H[i]}">${x.slice(1)}</td>`).join('')}</tr>`).join('');
+
+/* unduh */
+const B='https://raw.githubusercontent.com/alfirizki/oper-realese/240c143f5bb7d019bbb5a25d2255c2ca85a933f7/',dev=(c,p)=>`<svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="13" fill="${c}"/><g fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">${p}</g></svg>`,pcs='<rect x="10" y="12" width="28" height="19" rx="3"/><path d="M18 37h12M24 31v6"/>';
+const D=[
+{k:'apk',e:'APK',n:'Android',r:'Android 7.0 atau lebih baru',i:dev('#248a3d','<rect x="15" y="9" width="18" height="30" rx="4"/><path d="M22 34h4"/>'),f:'Oper-2.0.apk',z:10415736,h:'437bc8e2dece32be30a2c43e9da54a0a31f1ce97b29e3bf55408d9801c04d426',s:['Unduh APK langsung dari ponsel.','Buka berkasnya, lalu izinkan pemasangan dari sumber ini.','Buka Oper dan izinkan akses file.'],v:f=>'sha256sum '+f},
+{k:'win',e:'EXE',n:'Windows',r:'Windows 10 atau 11, 64-bit',i:dev('#0067e0',pcs),f:'Oper-2.0-Windows.exe',z:33980074,h:'d71f5262927f1d858b105206e9ee8ea74b5e866719da1ddaa0c0cd468d7ff0fb',s:['Unduh pemasangnya, lalu buka.','Bila muncul “Windows melindungi PC Anda”, pilih Info selengkapnya, lalu Tetap jalankan.','Bila firewall bertanya, izinkan Oper di jaringan privat.'],v:f=>`certutil -hashfile ${f} SHA256`},
+{k:'deb',e:'DEB',n:'Ubuntu dan Debian',r:'Termasuk turunannya, 64-bit',i:dev('#b85c00',pcs),f:'oper-2.0-Ubuntu-Debian.deb',z:36665492,h:'9e2aebd897994616510c0e6ba06f821ca2aff5a945531a53c752f8d782216ad4',s:['Unduh berkas DEB.','Buka terminal di folder unduhan, lalu jalankan perintah di bawah.','Buka Oper dari menu aplikasi.'],c:f=>'sudo apt install ./'+f,v:f=>'sha256sum '+f},
+{k:'rpm',e:'RPM',n:'Fedora',r:'64-bit',i:dev('#33539e',pcs),f:'oper-2.0-Fedora.rpm',z:36691025,h:'1e8c5063ed8de190c42182198fad558410e7cb257532be3f0e484f0086be778f',s:['Unduh berkas RPM.','Buka terminal di folder unduhan, lalu jalankan perintah di bawah.','Buka Oper dari menu aplikasi.'],c:f=>'sudo dnf install ./'+f,v:f=>'sha256sum '+f}];
+D.forEach(d=>d.u=B+d.f);const ua=navigator.userAgent,me=/Android/.test(ua)?0:/Windows/.test(ua)?1:/Fedora/.test(ua)?3:/Linux/.test(ua)?2:-1;let cur=me<0?1:me;const zs=d=>Math.round(d.z/1e6)+' MB';
+$('#os').innerHTML=D.map(d=>`<button role="tab" id="os-${d.k}">${d.i}<span><b>${d.n}</b><small>${d.r}</small></span><em></em></button>`).join('');
+const show=i=>{cur=i;const d=D[i];$('#box').setAttribute('aria-labelledby','os-'+d.k);$('#x-t').textContent='Memasang di '+d.n;$('#x-s').innerHTML=d.s.map(x=>`<li>${x}</li>`).join('');$('#x-c').hidden=!d.c;if(d.c)$('#c-cmd').textContent=d.c(d.f);$('#x-a').href=d.u;$('#x-a').textContent=`Unduh ${d.e}, ${zs(d)}`;$('#c-chk').textContent=d.v(d.f);$('#c-sha').textContent=d.h;D.forEach((o,j)=>$(`#os-${o.k} em`).textContent=zs(o));if(me==0||me==1){$('#utama').href=D[me].u;$('#utama').textContent='Unduh untuk '+D[me].n}};
+tabs($('#os'),D.length,show)(cur);
+for(const b of all('[data-c]'))b.onclick=async()=>{const c=$('#'+b.dataset.c);let t='Tersalin';try{await navigator.clipboard.writeText(c.textContent)}catch{getSelection().selectAllChildren(c);t='Terpilih'}b.textContent=t;setTimeout(()=>b.textContent='Salin',2000)};
+
+/* versi */
+const V=[['2.0','Oper untuk PC',['Aplikasi Windows dan Linux: kirim dan terima tanpa mengatur folder','PC yang sudah disetujui langsung menerima, juga untuk cadangan otomatis']],['1.9','Pindah HP dan QR',['Foto, musik, dokumen, kontak, dan aplikasi sekaligus ke ponsel baru','Sambung lewat kode QR, bisa juga tanpa Wi‑Fi','Kiriman antar ponsel dilanjutkan otomatis setelah putus','Folder utuh, teks, dan tautan, juga ke beberapa ponsel sekaligus','Mode gelap']],['1.8','Aplikasi terpasang',['Kirim atau cadangkan aplikasi, lalu pasang di ponsel lain','Tampilan baru dengan efek kaca']],['1.7','Android 7',['Bisa dipasang mulai Android 7.0']],['1.6','Antar ponsel',['Berbagi langsung antar pengguna Oper','Pratinjau foto, video, PDF, dan teks']],['1.0 – 1.5','Versi awal',['Buka isi ponsel dari File Explorer','Kirim ke folder berbagi Windows dan cadangan foto otomatis','Ambil file dari PC','Pembaruan langsung dari aplikasi']]];
+$('#log').innerHTML=V.map(([v,t,l],i)=>`<details ${i?'':'open'}><summary><div>${v}<span>${t}</span></div></summary><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul></details>`).join('');
+
+/* di situs sendiri, tautan mengikuti versi terbaru */
 const raw='https://raw.githubusercontent.com/alfirizki/oper-realese/main/';
-fetch(raw+'versi.json').then(r=>r.ok?r.json():0).then(v=>{if(!v)return;
- const ok=/^[\w.-]+$/,label={apk:'APK',win:'EXE',deb:'DEB',rpm:'RPM'},all={apk:v,...v.pc};
- for(const a of document.querySelectorAll('[data-k]')){const f=all[a.dataset.k];if(!f||!ok.test(f.file))continue;a.href=raw+f.file;a.textContent=`Unduh ${label[a.dataset.k]}, ${Math.round(f.ukuran/1e6)} MB`;
-  const c=$('#c-'+a.dataset.k);if(c)c.textContent=c.textContent.replace(/\.\/.*/,'./'+f.file)}
- $('#versi').textContent=v.versi;main()}).catch(()=>{});
+fetch(raw+'versi.json').then(r=>r.ok?r.json():0).then(v=>{if(!v)return;const m={apk:v,...v.pc};for(const d of D){const f=m[d.k];if(f&&/^[\w.-]+$/.test(f.file)&&/^[0-9a-f]{64}$/.test(f.sha256)){d.f=f.file;d.z=+f.ukuran;d.h=f.sha256;d.u=raw+f.file}}
+ all('.versi').forEach(e=>e.textContent=v.versi);show(cur);
+ if(v.versi!=V[0][0]){const e=document.createElement('details'),s=document.createElement('summary'),u=document.createElement('ul');s.textContent=v.versi;for(const x of String(v.catatan).split('\n')){const l=document.createElement('li');l.textContent=x.replace(/^- /,'');u.append(l)}e.append(s,u);e.open=true;$('#log').prepend(e)}}).catch(()=>{});
+
+/* navigasi */
+const menu=o=>{$('#menu').classList.toggle('on',o);$('#buka').setAttribute('aria-expanded',o)};$('#buka').onclick=()=>menu($('#buka').getAttribute('aria-expanded')!='true');$('#menu').onclick=()=>menu(false);addEventListener('keydown',e=>{if(e.key=='Escape')menu(false)});
+const links=all('#menu a'),scroll=()=>{const h=document.documentElement,y=h.scrollTop;$('#read').style.transform=`scaleX(${y/Math.max(1,h.scrollHeight-h.clientHeight)})`;let on='';for(const s of all('main section[id]'))if(s.offsetTop<=y+200)on='#'+s.id;links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==on))};
+addEventListener('scroll',scroll,{passive:true});scroll();
+if(calm)$('#lock').querySelector('animateTransform').remove();
 }</script></body></html>
