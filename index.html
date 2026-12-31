@@ -164,7 +164,7 @@ footer p{flex-basis:100%;max-width:none;border-top:1px solid #ffffff4d;padding-t
 <div><h1>Pindahkan file antara ponsel dan PC, langsung lewat Wi‑Fi yang sama</h1>
 <p>Buka Oper di keduanya, pilih file, lalu kirim. Tidak perlu kabel, akun, atau mengatur folder berbagi.</p>
 <div class="btns"><a class="btn sun" href="#unduh" id="utama">Unduh Oper</a><a class="btn alt" href="#kebutuhan">Lihat kegunaannya</a></div>
-<dl><dt>Ponsel</dt><dd>Android 7.0 atau lebih baru</dd><dt>PC</dt><dd>Windows 10 dan 11, Ubuntu, Debian, Fedora</dd><dt>Versi</dt><dd><span class="versi">2.0</span></dd></dl></div>
+<dl><dt>Ponsel</dt><dd>Android 7.0 atau lebih baru</dd><dt>PC</dt><dd>Windows 10 dan 11, Ubuntu, Debian, Fedora</dd><dt>Versi</dt><dd><span class="versi">2.1</span></dd></dl></div>
 <div id="demo"><div class="seg" role="group" aria-label="Arah kiriman"><button id="d-hp" aria-pressed="true">Ponsel ke PC</button><button id="d-pc" aria-pressed="false">PC ke ponsel</button></div>
 <div class="stage" id="stage"><div class="lap"><div class="scr"><div class="ui" id="ui-pc"></div></div></div><div class="fone"><div class="ui" id="ui-hp"></div></div></div>
 <p id="say" aria-live="polite"></p></div>
@@ -198,7 +198,7 @@ footer p{flex-basis:100%;max-width:none;border-top:1px solid #ffffff4d;padding-t
 <g id="lock"><circle cx="180" cy="290" r="19" fill="#248a3d"/><path d="M173 288v-5a7 7 0 0 1 14 0v5" stroke="#fff" stroke-width="3.5" fill="none"/><rect x="170" y="287" width="20" height="13" rx="3" fill="#fff"/><animateTransform attributeName="transform" type="translate" values="0 0;200 0;200 0" keyTimes="0;.8;1" dur="3.4s" repeatCount="indefinite"/></g></svg>
 <dl><div><dt>Terenkripsi di setiap kiriman</dt><dd>Dari Oper ke Oper, isi file dikunci dengan AES‑GCM. Kuncinya dibuat baru lewat pertukaran ECDH P‑256.</dd></div><div><dt>Kode enam angka</dt><dd>Kode yang sama di kedua layar memastikan Anda tersambung ke perangkat yang benar.</dd></div><div><dt>Tanpa akun</dt><dd>Oper hanya menghubungi internet untuk memeriksa dan mengunduh versi baru. Rinciannya ada di <a href="https://alfirizki.github.io/oper-realese/privasi.html" style="color:#7db8ff">Kebijakan privasi</a>.</dd></div><div><dt>Izin yang diminta di Android</dt><dd>Akses file untuk membaca dan menyimpan kiriman. Kamera hanya untuk memindai QR, dan kontak hanya bila Anda menyertakannya di Pindah HP.</dd></div><div><dt>Yang perlu diwaspadai</dt><dd>Akses lewat File Explorer memakai FTP yang tidak terenkripsi. Pakai hanya di jaringan yang Anda percaya.</dd></div></dl></div></div></section>
 
-<section class="band" id="unduh"><div class="in"><div class="head rise"><h2>Unduh Oper <span class="versi">2.0</span></h2><p class="soft">Pasang di ponsel dan di PC. Setelah itu Oper memberi tahu sendiri bila ada versi baru.</p></div>
+<section class="band" id="unduh"><div class="in"><div class="head rise"><h2>Unduh Oper <span class="versi">2.1</span></h2><p class="soft">Pasang di ponsel dan di PC. Setelah itu Oper memberi tahu sendiri bila ada versi baru.</p></div>
 <div class="dl"><div class="os" role="tablist" aria-label="Perangkat" aria-orientation="vertical" id="os"></div>
 <div class="box" id="box" role="tabpanel"><h3 id="x-t"></h3><ol id="x-s"></ol><div id="x-c" class="cmd"><code id="c-cmd"></code><button data-c="c-cmd">Salin</button></div>
 <a class="btn" id="x-a" href="https://github.com/alfirizki/oper-realese" style="margin-top:18px"></a>
@@ -210,6 +210,7 @@ footer p{flex-basis:100%;max-width:none;border-top:1px solid #ffffff4d;padding-t
 <details><summary>Apakah kuota internet terpakai?</summary><p>Tidak untuk memindahkan file. Internet hanya dipakai saat mengunduh Oper dan memeriksa pembaruan.</p></details>
 <details><summary>Di mana file yang diterima?</summary><p>Di PC, buka Download lalu folder Dari Oper. Di aplikasi ada juga tombol Buka folder kiriman.</p></details>
 <details><summary>Apakah chat WhatsApp ikut pindah?</summary><p>Tidak. Yang ikut hanya foto, video, dan dokumen WhatsApp. Untuk chat, pakai fitur pindah atau cadangan dari WhatsApp sendiri.</p></details>
+<details><summary>Bisakah mengirim satu folder penuh?</summary><p>Bisa, dari ponsel maupun PC. Di ponsel, pilih Folder beserta isinya di Transfer. Di PC, seret foldernya ke jendela Oper. Subfolder ikut dengan susunan yang sama, sedangkan folder kosong tidak ikut. Android tidak mengizinkan memilih folder Download paling atas, jadi pilih folder di dalamnya.</p></details>
 <details><summary>Seberapa besar file yang bisa dikirim?</summary><p>Oper tidak membatasi ukuran file. Batasnya ruang kosong di perangkat penerima, dan paling banyak 200.000 file sekali kirim.</p></details>
 <details><summary>Kenapa Windows menampilkan peringatan?</summary><p>Windows memperingatkan aplikasi yang belum dikenalnya. Unduh hanya dari halaman ini, lalu pilih Info selengkapnya dan Tetap jalankan.</p></details>
 <details><summary>Apakah ada untuk iPhone atau Mac?</summary><p>Belum. Oper tersedia untuk Android, Windows, Ubuntu, Debian, dan Fedora.</p></details></div></div></section>
@@ -218,7 +219,7 @@ footer p{flex-basis:100%;max-width:none;border-top:1px solid #ffffff4d;padding-t
 </main>
 
 <footer class="band"><div class="in"><h2>Coba kirim file pertama Anda</h2><div class="btns"><a class="btn sun" href="#unduh">Unduh Oper</a><a class="btn alt" href="https://github.com/alfirizki/oper-realese">Semua berkas di GitHub</a></div>
-<p><span>Dibuat oleh Symdig, System Digital Teknologi</span><a href="https://alfirizki.github.io/oper-realese/privasi.html">Kebijakan privasi</a><a href="https://alfirizki.github.io/oper-realese/ketentuan.html">Ketentuan penggunaan</a><a href="https://alfirizki.github.io/oper-realese/lisensi.html">Lisensi</a><a href="https://alfirizki.github.io/oper-realese/kontak.html">Kontak</a><a href="mailto:info@symdig.id">info@symdig.id</a><span>Oper <span class="versi">2.0</span></span></p></div></footer>
+<p><span>Dibuat oleh Symdig, System Digital Teknologi</span><a href="https://alfirizki.github.io/oper-realese/privasi.html">Kebijakan privasi</a><a href="https://alfirizki.github.io/oper-realese/ketentuan.html">Ketentuan penggunaan</a><a href="https://alfirizki.github.io/oper-realese/lisensi.html">Lisensi</a><a href="https://alfirizki.github.io/oper-realese/kontak.html">Kontak</a><a href="mailto:info@symdig.id">info@symdig.id</a><span>Oper <span class="versi">2.1</span></span></p></div></footer>
 
 <script>{
 const $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)],calm=matchMedia('(prefers-reduced-motion:reduce)').matches,wait=ms=>new Promise(r=>setTimeout(r,ms));
@@ -227,7 +228,7 @@ const I={foto:['#d6204e',svg('<rect x="4" y="4" width="16" height="16" rx="3"/><
 const ico=t=>`<span class="ico" style="background:${I[t][0]}">${I[t][1]}</span>`;
 
 /* simulasi kirim: src memilih, dst menerima */
-const F={hp:[['foto','Pantai.jpg',4],['vid','Liburan.mp4',90],['dok','Tiket.pdf',2]],pc:[['dok','Laporan.pdf',3],['map','Foto wisuda',240],['lagu','Lagu.mp3',5]]};
+const F={hp:[['foto','Pantai.jpg',4],['vid','Liburan.mp4',90],['map','Album Bali',120]],pc:[['dok','Laporan.pdf',3],['map','Foto wisuda',240],['lagu','Lagu.mp3',5]]};
 const S={src:'hp',sel:new Set([0]),step:'pilih',p:0,trust:false,got:{hp:[],pc:[]},auto:!calm,run:0};
 const other=()=>S.src=='hp'?'pc':'hp',mb=n=>n+' MB',sum=()=>[...S.sel].reduce((a,i)=>a+F[S.src][i][2],0);
 const row=([t,n,m],i,b)=>b?`<button class="fi" data-i="${i}" aria-pressed="${S.sel.has(i)}">${ico(t)}<span><b>${n}</b>${mb(m)}</span></button>`:`<div class="fi done">${ico(t)}<span><b>${n}</b>${mb(m)}</span></div>`;
@@ -262,7 +263,7 @@ draw();
 
 /* kegunaan */
 const U=[
-['Foto ke PC','d','pc','Kirim foto dan video ke PC','Kualitas aslinya tetap karena file disalin apa adanya.',['Di ponsel, buka Transfer lalu Oper lain','Pilih foto, video, dokumen, atau satu folder','Ketuk nama PC Anda, lalu cocokkan kode bila diminta'],'Kiriman masuk ke Download, folder Dari Oper. Bila terputus, file besar dilanjutkan dari bagian terakhir.'],
+['Foto ke PC','d','pc','Kirim foto atau satu folder ke PC','Kualitas aslinya tetap karena file disalin apa adanya.',['Di ponsel, buka Transfer dan ketuk nama PC Anda','Pilih foto dan dokumen, atau Folder beserta isinya','Cocokkan kode bila diminta'],'Kiriman masuk ke Download, folder Dari Oper. Subfolder ikut dan susunannya tetap sama. Bila terputus, file besar dilanjutkan dari bagian terakhir.'],
 ['File ke ponsel','d','pc-kirim','Kirim file dari PC ke ponsel','Cocok untuk film, dokumen kerja, atau folder musik.',['Seret file atau folder ke jendela Oper di PC','Pilih satu atau beberapa ponsel sekaligus','Terima di ponsel'],'Teks dan tautan juga bisa dikirim, tanpa membuat file dulu.'],
 ['Cadangan otomatis','p','cadangan','Cadangkan foto ke PC tanpa diingat-ingat','Diperiksa sekitar tiap 30 menit selama ponsel di Wi‑Fi yang sama dan Oper terbuka di PC.',['Kirim satu file ke PC dan pilih Selalu terima dari ponsel ini','Di Cadangan ke PC, nyalakan Cadangkan otomatis','Pilih yang ikut: foto kamera, media WhatsApp, dokumen'],'Foto disusun per bulan dan hanya file baru yang disalin. Menghapus foto di ponsel tidak menghapus salinannya di PC.'],
 ['Pindah HP','p','pindah','Pindahkan isi ponsel lama ke yang baru','Foto, musik, dokumen, kontak, dan aplikasi dalam satu kiriman.',['Pasang Oper di kedua ponsel, lalu buka Pindah HP','Di ponsel baru, tampilkan kode QR','Di ponsel lama, pilih isinya lalu pindai kodenya'],'Chat dan login di dalam aplikasi tidak ikut.'],
@@ -288,7 +289,7 @@ N.forEach((_,i)=>$('#n-'+i).onclick=()=>{net=i;calc()});P.forEach((p,i)=>$('#p-'
 
 /* tabel: y ya, n tidak, t teks */
 const H=['Oper di PC','File Explorer','Kabel USB'];
-$('#tb').innerHTML=[['Pasang aplikasi di PC','tSekali saja','tTidak perlu','tTidak perlu'],['Yang disiapkan','tCocokkan kode sekali','tKetik alamat, izinkan di ponsel','tTancapkan kabel, pilih transfer file'],['Kirim dua arah','yYa','yYa','yYa'],['Terenkripsi','yYa','nTidak','tTidak lewat jaringan'],['Dilanjutkan setelah putus','yYa','nTidak','nTidak'],['Cadangan otomatis','yYa','nTidak','nTidak'],['Kirim teks dan tautan','yYa','nTidak','nTidak']].map(([h,...c])=>`<tr><th scope="row">${h}</th>${c.map((x,i)=>`<td class="${x[0]}${i?'':' best'}" data-l="${H[i]}">${x.slice(1)}</td>`).join('')}</tr>`).join('');
+$('#tb').innerHTML=[['Pasang aplikasi di PC','tSekali saja','tTidak perlu','tTidak perlu'],['Yang disiapkan','tCocokkan kode sekali','tKetik alamat, izinkan di ponsel','tTancapkan kabel, pilih transfer file'],['Kirim dua arah','yYa','yYa','yYa'],['Kirim folder beserta isinya','yYa','yYa','yYa'],['Terenkripsi','yYa','nTidak','tTidak lewat jaringan'],['Dilanjutkan setelah putus','yYa','nTidak','nTidak'],['Cadangan otomatis','yYa','nTidak','nTidak'],['Kirim teks dan tautan','yYa','nTidak','nTidak']].map(([h,...c])=>`<tr><th scope="row">${h}</th>${c.map((x,i)=>`<td class="${x[0]}${i?'':' best'}" data-l="${H[i]}">${x.slice(1)}</td>`).join('')}</tr>`).join('');
 
 /* unduh */
 const B='https://raw.githubusercontent.com/alfirizki/oper-realese/240c143f5bb7d019bbb5a25d2255c2ca85a933f7/',dev=(c,p)=>`<svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="13" fill="${c}"/><g fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">${p}</g></svg>`,pcs='<rect x="10" y="12" width="28" height="19" rx="3"/><path d="M18 37h12M24 31v6"/>';
@@ -304,7 +305,7 @@ tabs($('#os'),D.length,show)(cur);
 for(const b of all('[data-c]'))b.onclick=async()=>{const c=$('#'+b.dataset.c);let t='Tersalin';try{await navigator.clipboard.writeText(c.textContent)}catch{getSelection().selectAllChildren(c);t='Terpilih'}b.textContent=t;setTimeout(()=>b.textContent='Salin',2000)};
 
 /* versi */
-const V=[['2.0','Oper untuk PC',['Aplikasi Windows dan Linux: kirim dan terima tanpa mengatur folder','PC yang sudah disetujui langsung menerima, juga untuk cadangan otomatis']],['1.9','Pindah HP dan QR',['Foto, musik, dokumen, kontak, dan aplikasi sekaligus ke ponsel baru','Sambung lewat kode QR, bisa juga tanpa Wi‑Fi','Kiriman antar ponsel dilanjutkan otomatis setelah putus','Folder utuh, teks, dan tautan, juga ke beberapa ponsel sekaligus','Mode gelap']],['1.8','Aplikasi terpasang',['Kirim atau cadangkan aplikasi, lalu pasang di ponsel lain','Tampilan baru dengan efek kaca']],['1.7','Android 7',['Bisa dipasang mulai Android 7.0']],['1.6','Antar ponsel',['Berbagi langsung antar pengguna Oper','Pratinjau foto, video, PDF, dan teks']],['1.0 – 1.5','Versi awal',['Buka isi ponsel dari File Explorer','Kirim ke folder berbagi Windows dan cadangan foto otomatis','Ambil file dari PC','Pembaruan langsung dari aplikasi']]];
+const V=[['2.1','Kirim folder ke PC',['Kirim folder beserta isinya ke PC, susunan subfoldernya tetap sama','Folder di Untuk PC juga bisa dibuka dan disalin lewat File Explorer']],['2.0','Oper untuk PC',['Aplikasi Windows dan Linux: kirim dan terima tanpa mengatur folder','PC yang sudah disetujui langsung menerima, juga untuk cadangan otomatis']],['1.9','Pindah HP dan QR',['Foto, musik, dokumen, kontak, dan aplikasi sekaligus ke ponsel baru','Sambung lewat kode QR, bisa juga tanpa Wi‑Fi','Kiriman antar ponsel dilanjutkan otomatis setelah putus','Folder utuh, teks, dan tautan, juga ke beberapa ponsel sekaligus','Mode gelap']],['1.8','Aplikasi terpasang',['Kirim atau cadangkan aplikasi, lalu pasang di ponsel lain','Tampilan baru dengan efek kaca']],['1.7','Android 7',['Bisa dipasang mulai Android 7.0']],['1.6','Antar ponsel',['Berbagi langsung antar pengguna Oper','Pratinjau foto, video, PDF, dan teks']],['1.0 – 1.5','Versi awal',['Buka isi ponsel dari File Explorer','Kirim ke folder berbagi Windows dan cadangan foto otomatis','Ambil file dari PC','Pembaruan langsung dari aplikasi']]];
 $('#log').innerHTML=V.map(([v,t,l],i)=>`<details ${i?'':'open'}><summary><div>${v}<span>${t}</span></div></summary><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul></details>`).join('');
 
 /* di situs sendiri, tautan mengikuti versi terbaru */

@@ -1,9 +1,9 @@
 {
-  "versi": "2.0",
-  "catatan": "- Oper untuk PC Windows dan Linux: kirim dan terima tanpa mengatur folder\n- PC yang sudah disetujui langsung menerima, juga untuk cadangan otomatis",
-  "file": "Oper-2.0.apk",
-  "ukuran": 10415736,
-  "sha256": "437bc8e2dece32be30a2c43e9da54a0a31f1ce97b29e3bf55408d9801c04d426",
+  "versi": "2.1",
+  "catatan": "- Kirim folder beserta isinya ke PC, susunan subfoldernya tetap sama\n- Folder di Untuk PC juga bisa dibuka dan disalin lewat File Explorer",
+  "file": "Oper-2.1.apk",
+  "ukuran": 10432120,
+  "sha256": "b8067e3f7a24025d4da193339f4bdeb4d31daf7f4ccee58a7470098de48d518a",
   "pc": {
     "versi": "2.0",
     "catatan": "- Versi pertama Oper untuk Windows dan Linux",
