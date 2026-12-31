@@ -16,7 +16,7 @@ html{scroll-behavior:smooth;scroll-padding-top:84px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:"Inter Tight",Inter,system-ui,sans-serif;line-height:1.08;letter-spacing:-.02em;margin:0;text-wrap:balance}
 h1{font-size:clamp(36px,4.3vw,52px)}h2{font-size:clamp(30px,3.6vw,42px)}h3{font-size:21px;line-height:1.25;letter-spacing:-.01em}
-p{margin:0;max-width:62ch}a{color:var(--link)}img{display:block;max-width:100%;height:auto}[hidden]{display:none!important}
+p{margin:0;max-width:62ch}a{color:var(--link);text-decoration:none}main a:not(.btn){font-weight:600}img{display:block;max-width:100%;height:auto}[hidden]{display:none!important}
 button,input{font:inherit;color:inherit}button{cursor:pointer}
 :focus-visible{outline:3px solid #ff9500;outline-offset:3px;border-radius:8px}
 .band{padding:clamp(52px,7vw,100px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
@@ -31,8 +31,8 @@ button,input{font:inherit;color:inherit}button{cursor:pointer}
 .bar nav{display:flex;align-items:center;gap:26px;max-width:calc(1180px + 10vw);margin:auto;padding:12px max(5vw,16px);height:68px}
 .bar b{display:flex;align-items:center;gap:10px;font:700 22px "Inter Tight",Inter,sans-serif;margin-right:auto}
 .bar svg{width:28px;height:28px}
-.bar nav a{color:#fff;text-decoration:none;font-weight:500;font-size:16px;padding:10px 0;background:linear-gradient(#fff,#fff) 0 calc(100% - 6px)/0 2px no-repeat;transition:background-size .3s var(--ease)}
-.bar nav a:hover,.bar nav a.on{background-size:100% 2px}
+.bar nav a{color:#fff;text-decoration:none;font-weight:500;font-size:16px;padding:10px 0;transition:color .2s}
+.bar nav a:not(.btn):hover,.bar nav a.on{color:var(--sun)}
 .bar nav .btn{min-height:44px;padding:8px 20px;background:var(--sun);color:#14181f;font-weight:600}
 #menu{display:flex;gap:26px}#buka{display:none;width:44px;height:44px;border:0;background:none;padding:12px 10px;margin:0 -10px 0 -8px}#buka i,#buka i::before,#buka i::after{content:"";display:block;height:2.5px;background:#fff;border-radius:9px;transition:transform .3s var(--ease),background .2s}#buka i::before{transform:translateY(-7px)}#buka i::after{transform:translateY(4.5px)}[aria-expanded=true]#buka i{background:none}[aria-expanded=true]#buka i::before{transform:rotate(45deg)}[aria-expanded=true]#buka i::after{transform:translateY(-2.5px) rotate(-45deg)}
 #read{position:absolute;left:0;bottom:0;height:3px;width:100%;background:var(--sun);transform:scaleX(0);transform-origin:0 0}
@@ -78,7 +78,7 @@ button.fi:hover{transform:translateY(-2px)}.fi b{font-weight:600;display:block;o
 .fly{position:absolute;z-index:5;left:0;top:0;pointer-events:none;box-shadow:0 8px 18px #001f4d59}
 @keyframes pop{from{transform:scale(.88);opacity:0}}
 #say{color:#fff;text-align:center;margin:18px auto 0;min-height:3.1em;font-size:16px;max-width:52ch}
-#say button{border:0;background:none;color:#fff;text-decoration:underline;font-weight:600;padding:10px 4px;margin:-10px 0}
+#say button{border:0;background:none;color:var(--sun);font-weight:600;padding:10px 4px;margin:-10px 0}
 
 /* kebutuhan */
 .tabs{display:flex;gap:8px;overflow-x:auto;padding:4px 4px 14px;margin:0 -4px;scrollbar-width:thin}
@@ -141,7 +141,7 @@ summary::after{content:"";width:11px;height:11px;border:solid var(--link);border
 details>:not(summary){margin:0 0 20px}details ul{padding-left:20px}
 .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(24px,5vw,72px);align-items:start}.two>div:last-child{border-bottom:1px solid var(--skyline)}
 summary span{font-weight:500;color:var(--soft);font-size:16px;margin-left:12px}.white details,.white .two>div:last-child{border-color:var(--line)}
-footer{background:var(--blue);color:#fff}footer a:not(.btn){color:#fff}
+footer{background:var(--blue);color:#fff}footer a:not(.btn){color:#fff;font-weight:600}footer a:not(.btn):hover{color:var(--sun)}
 footer .in{display:flex;flex-wrap:wrap;gap:26px 48px;align-items:end;justify-content:space-between}footer h2{max-width:16ch}footer .btns{margin:0}
 footer p{flex-basis:100%;max-width:none;border-top:1px solid #ffffff4d;padding-top:20px;font-size:15px;display:flex;flex-wrap:wrap;gap:6px 28px}
 
